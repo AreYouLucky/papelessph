@@ -11,8 +11,9 @@ PSA, DFA, LTO, CSC, NAPOLCOM, TESDA and Supreme Court sites block automated read
 
 ### Birth Certificate (PSA)
 
-- **Where:** PSA Civil Registry System (CRS) outlet, o online delivery
+- **Where:** PSA Civil Registry System (CRS) outlet, o online delivery sa [psahelpline.ph](https://psahelpline.ph/)
 - **Last checked:** 2026-12-22
+- **Contact:** PSA, (02) 8461-0500. Trunkline. Hanapin ang civil registration.
 - **Sources:** [PSA Masbate Citizen's Charter 2026](https://rsso05.psa.gov.ph/system/files/documents/MBT%20-%202026%20Citizens%20Charter.pdf), [PSA Central Office Citizen's Charter 2024](https://psa.gov.ph/sites/default/files/citizen-charter/PSA-2024-Citizens-Charter-Central-Offices-External-Services.pdf)
 
 #### Walk-in sa CRS outlet
@@ -22,7 +23,7 @@ Time: Karaniwang 2–3 oras. Mas matagal kung kailangan ng manual verification.
 
 Requirements:
 
-- [ ] CRS appointment slip. Mag-book online bago pumunta sa PSA CRS outlet.
+- [ ] CRS appointment slip. Libreng mag-book sa [appointment.psa.gov.ph](https://appointment.psa.gov.ph/) bago pumunta.
 - [ ] Accomplished application form. Ihanda ang buong pangalan, birthday, birthplace at pangalan ng magulang.
 - [ ] Valid ID. Original, hindi expired.
 - [ ] *Kung representative ang kukuha:* Authorization letter o SPA
@@ -30,7 +31,7 @@ Requirements:
 
 Steps:
 
-1. Mag-book ng appointment sa PSA CRS outlet.
+1. Mag-book ng appointment sa [appointment.psa.gov.ph](https://appointment.psa.gov.ph/).
 2. Pumunta sa schedule mo at i-submit ang form at ID.
 3. Magbayad sa cashier at itago ang resibo.
 4. Hintayin at i-check ang dokumento bago umalis.
@@ -40,8 +41,9 @@ Steps:
 
 ### Marriage Certificate (PSA)
 
-- **Where:** PSA Civil Registry System (CRS) outlet, o online delivery
+- **Where:** PSA Civil Registry System (CRS) outlet, o online delivery sa [psahelpline.ph](https://psahelpline.ph/)
 - **Last checked:** 2026-12-22
+- **Contact:** PSA, (02) 8461-0500. Trunkline. Hanapin ang civil registration.
 - **Sources:** [PSA Masbate Citizen's Charter 2026](https://rsso05.psa.gov.ph/system/files/documents/MBT%20-%202026%20Citizens%20Charter.pdf), [PSA Central Office Citizen's Charter 2024](https://psa.gov.ph/sites/default/files/citizen-charter/PSA-2024-Citizens-Charter-Central-Offices-External-Services.pdf)
 
 #### Walk-in sa CRS outlet
@@ -51,7 +53,7 @@ Time: Karaniwang 2–3 oras. Mas matagal kung kailangan ng manual verification.
 
 Requirements:
 
-- [ ] CRS appointment slip. Mag-book online bago pumunta sa PSA CRS outlet.
+- [ ] CRS appointment slip. Libreng mag-book sa [appointment.psa.gov.ph](https://appointment.psa.gov.ph/) bago pumunta.
 - [ ] Accomplished application form. Ihanda ang pangalan ng mag-asawa, petsa at lugar ng kasal.
 - [ ] Valid ID. Original, hindi expired.
 - [ ] *Kung representative ang kukuha:* Authorization letter o SPA
@@ -59,7 +61,7 @@ Requirements:
 
 Steps:
 
-1. Mag-book ng appointment sa PSA CRS outlet.
+1. Mag-book ng appointment sa [appointment.psa.gov.ph](https://appointment.psa.gov.ph/).
 2. Pumunta sa schedule mo at i-submit ang form at ID.
 3. Magbayad sa cashier at itago ang resibo.
 4. Hintayin at i-check ang dokumento bago umalis.
@@ -69,8 +71,9 @@ Steps:
 
 ### CENOMAR (PSA)
 
-- **Where:** PSA Civil Registry System (CRS) outlet, o online delivery
+- **Where:** PSA Civil Registry System (CRS) outlet, o online delivery sa [psahelpline.ph](https://psahelpline.ph/)
 - **Last checked:** 2026-12-22
+- **Contact:** PSA, (02) 8461-0500. Trunkline. Hanapin ang civil registration.
 - **Sources:** [PSA Masbate Citizen's Charter 2026](https://rsso05.psa.gov.ph/system/files/documents/MBT%20-%202026%20Citizens%20Charter.pdf), [PSA Central Office Citizen's Charter 2024](https://psa.gov.ph/sites/default/files/citizen-charter/PSA-2024-Citizens-Charter-Central-Offices-External-Services.pdf)
 
 #### Walk-in sa CRS outlet
@@ -80,7 +83,7 @@ Time: Karaniwang 2–3 oras. Mas matagal kung kailangan ng manual verification.
 
 Requirements:
 
-- [ ] CRS appointment slip. Mag-book online bago pumunta sa PSA CRS outlet.
+- [ ] CRS appointment slip. Libreng mag-book sa [appointment.psa.gov.ph](https://appointment.psa.gov.ph/) bago pumunta.
 - [ ] Accomplished application form. Ihanda ang buong pangalan, birthday, birthplace at pangalan ng magulang.
 - [ ] Valid ID. Original, hindi expired.
 - [ ] *Kung representative ang kukuha:* Authorization letter o SPA
@@ -88,7 +91,7 @@ Requirements:
 
 Steps:
 
-1. Mag-book ng appointment sa PSA CRS outlet.
+1. Mag-book ng appointment sa [appointment.psa.gov.ph](https://appointment.psa.gov.ph/).
 2. Pumunta sa schedule mo at i-submit ang form at ID.
 3. Magbayad sa cashier at itago ang resibo.
 4. Hintayin at i-check ang dokumento bago umalis.
@@ -98,8 +101,9 @@ Steps:
 
 ### Death Certificate (PSA)
 
-- **Where:** PSA Civil Registry System (CRS) outlet, o online delivery
+- **Where:** PSA Civil Registry System (CRS) outlet, o online delivery sa [psahelpline.ph](https://psahelpline.ph/)
 - **Last checked:** 2026-12-22
+- **Contact:** PSA, (02) 8461-0500. Trunkline. Hanapin ang civil registration.
 - **Sources:** [PSA Masbate Citizen's Charter 2026](https://rsso05.psa.gov.ph/system/files/documents/MBT%20-%202026%20Citizens%20Charter.pdf), [PSA Central Office Citizen's Charter 2024](https://psa.gov.ph/sites/default/files/citizen-charter/PSA-2024-Citizens-Charter-Central-Offices-External-Services.pdf)
 
 #### Walk-in sa CRS outlet
@@ -109,7 +113,7 @@ Time: Karaniwang 2–3 oras. Mas matagal kung kailangan ng manual verification.
 
 Requirements:
 
-- [ ] CRS appointment slip. Mag-book online bago pumunta sa PSA CRS outlet.
+- [ ] CRS appointment slip. Libreng mag-book sa [appointment.psa.gov.ph](https://appointment.psa.gov.ph/) bago pumunta.
 - [ ] Accomplished application form. Ihanda ang buong pangalan, petsa at lugar ng pagpanaw.
 - [ ] Valid ID. Original, hindi expired.
 - [ ] *Kung representative ang kukuha:* Authorization letter o SPA
@@ -117,7 +121,7 @@ Requirements:
 
 Steps:
 
-1. Mag-book ng appointment sa PSA CRS outlet.
+1. Mag-book ng appointment sa [appointment.psa.gov.ph](https://appointment.psa.gov.ph/).
 2. Pumunta sa schedule mo at i-submit ang form at ID.
 3. Magbayad sa cashier at itago ang resibo.
 4. Hintayin at i-check ang dokumento bago umalis.
@@ -131,6 +135,7 @@ Steps:
 
 - **Where:** PhilSys registration center na malapit sa'yo
 - **Last checked:** 2026-12-22
+- **Contact:** PhilSys, 1388. May bayad ang tawag.
 - **Sources:** [PhilSys supporting documents](https://www.philsys.gov.ph/supporting-documents/), [PSA: Registration to PhilSys](https://psa.gov.ph/content/registration-philippine-identification-system-philsys)
 
 #### New registration
@@ -146,7 +151,7 @@ Requirements:
 
 Steps:
 
-1. I-check ang listahan ng accepted documents sa PhilSys site.
+1. I-check ang listahan ng [accepted documents](https://www.philsys.gov.ph/supporting-documents/) sa PhilSys site.
 2. Pumunta sa registration center dala ang originals.
 3. I-check nang mabuti ang encoded details mo.
 4. Magpa-capture ng biometrics at itago ang transaction slip.
@@ -157,6 +162,7 @@ Steps:
 
 - **Where:** DFA consular office na pinili mo sa appointment
 - **Last checked:** 2026-12-22
+- **Contact:** DFA, (02) 8651-9400. Kung problema sa online appointment, tumawag sa [(02) 8234-3488](tel:+63282343488).
 - **Sources:** [DFA: Adult renewal requirements](https://consular.dfa.gov.ph/adult-renewal-epassport/), [DFA (Beirut) 2026: New adult requirements](https://beirutpe.dfa.gov.ph/images/2026/ANNEX_A__BASIC_REQUIREMENTS_FOR_ADULT_NEW_APPLICATIONS_-2.pdf), [DFA (Manama): New minor requirements](https://manamape.dfa.gov.ph/images/2024/Consular_Services/PASSPORT_REQUIREMENTS/BASIC_REQUIREMENTS_FOR_MINOR_NEW_APPLICATIONS.pdf), [DFA: Reminders at fees](https://dfa.gov.ph/100-passport-information/249-reminders)
 
 #### New (adult)
@@ -166,7 +172,7 @@ Time: Tingnan ang release date sa DFA site mo
 
 Requirements:
 
-- [ ] Confirmed online appointment. Sa passport.gov.ph lang mag-book.
+- [ ] Confirmed online appointment. Sa [passport.gov.ph](https://www.passport.gov.ph/) lang mag-book.
 - [ ] Accomplished application form
 - [ ] PSA birth certificate. Original at photocopy.
 - [ ] Valid government ID. Original at isang photocopy. I-check ang DFA list ng accepted IDs.
@@ -176,7 +182,7 @@ Requirements:
 
 Steps:
 
-1. Mag-book at magbayad sa passport.gov.ph.
+1. Mag-book at magbayad sa [passport.gov.ph](https://www.passport.gov.ph/).
 2. I-print ang application form at confirmation.
 3. Pumunta nang personal sa schedule mo dala ang originals at photocopies.
 4. Magpa-biometrics at i-check ang details bago mag-confirm.
@@ -191,14 +197,14 @@ Time: Tingnan ang release date sa DFA site mo
 
 Requirements:
 
-- [ ] Confirmed online appointment. Sa passport.gov.ph lang mag-book.
+- [ ] Confirmed online appointment. Sa [passport.gov.ph](https://www.passport.gov.ph/) lang mag-book.
 - [ ] Accomplished application form
 - [ ] Current ePassport. Kasama ang photocopy ng data page.
 - [ ] *Kung magpapalit ng pangalan:* PSA document na nagpapakita ng bagong pangalan. Original, tulad ng PSA marriage certificate.
 
 Steps:
 
-1. Mag-book at magbayad sa passport.gov.ph.
+1. Mag-book at magbayad sa [passport.gov.ph](https://www.passport.gov.ph/).
 2. Pumunta nang personal sa schedule mo dala ang lumang passport.
 3. Magpa-biometrics at i-check ang details.
 4. Kunin ang passport o hintayin ang delivery.
@@ -213,7 +219,7 @@ Time: Tingnan ang release date sa DFA site mo
 
 Requirements:
 
-- [ ] Confirmed online appointment. Sa passport.gov.ph lang mag-book.
+- [ ] Confirmed online appointment. Sa [passport.gov.ph](https://www.passport.gov.ph/) lang mag-book.
 - [ ] Accomplished application form. Pirmado ng magulang o guardian.
 - [ ] PSA birth certificate ng bata. Original at photocopy.
 - [ ] Passport o valid government ID ng magulang. Original at photocopy.
@@ -224,7 +230,7 @@ Requirements:
 
 Steps:
 
-1. Mag-book at magbayad sa passport.gov.ph.
+1. Mag-book at magbayad sa [passport.gov.ph](https://www.passport.gov.ph/).
 2. Pumunta kasama ang bata sa schedule ninyo.
 3. I-submit ang requirements at magpa-biometrics.
 4. Kunin ang passport o hintayin ang delivery.
@@ -233,8 +239,9 @@ Steps:
 
 ### Driver's License (LTO)
 
-- **Where:** LTO licensing office o LTMS portal (portal.lto.gov.ph)
+- **Where:** LTO licensing office o [LTMS portal](https://portal.lto.gov.ph/)
 - **Last checked:** 2026-12-22
+- **Contact:** LTO, (02) 8922-9061. Trunkline ng central office.
 - **Sources:** [LTO Citizen's Charter 2025](https://lto.gov.ph/wp-content/uploads/2025/09/LTO-CC-2025-External.pdf), [LTMS portal](https://portal.lto.gov.ph/)
 
 #### Student permit
@@ -252,7 +259,7 @@ Requirements:
 
 Steps:
 
-1. Gumawa ng LTMS account sa portal.lto.gov.ph.
+1. Gumawa ng LTMS account sa [portal.lto.gov.ph](https://portal.lto.gov.ph/).
 2. Tapusin ang driving course at medical exam.
 3. Pumunta sa LTO office para i-submit ang requirements.
 4. Magpa-biometrics, magbayad, at kunin ang permit.
@@ -291,13 +298,13 @@ Requirements:
 - [ ] Current driver's license
 - [ ] Application for Permits and Licenses (APL) form
 - [ ] Medical certificate. Galing sa LTO-accredited clinic at ipinapadala electronically.
-- [ ] *Kung kailangan sa renewal mo. May mga exempted, kaya i-check sa LTMS:* Comprehensive Driver's Education (CDE) certificate. Libreng online course at exam sa LTMS portal.
+- [ ] *Kung kailangan sa renewal mo. May mga exempted, kaya i-check sa LTMS:* Comprehensive Driver's Education (CDE) certificate. Libreng online course at exam sa [LTMS portal](https://portal.lto.gov.ph/).
 
 Steps:
 
-1. Mag-login sa LTMS portal at i-check kung kailangan mo ng CDE.
+1. Mag-login sa [LTMS portal](https://portal.lto.gov.ph/) at i-check kung kailangan mo ng CDE.
 2. Magpa-medical sa accredited clinic.
-3. Mag-renew online o sa LTO office.
+3. Mag-renew sa [LTMS portal](https://portal.lto.gov.ph/) o sa LTO office.
 4. Magbayad at kunin ang bagong license.
 
 > *To confirm:* May penalty kapag late ang renewal. I-confirm ang total sa LTO.  
@@ -306,6 +313,7 @@ Steps:
 
 - **Where:** Post office na may Postal ID capture station
 - **Last checked:** 2026-12-22
+- **Contact:** PHLPost, (02) 8288-7678. Para sa Postal ID, puwede rin sa [0953-993-9247](tel:+639539939247). Monday–Friday, 8 AM–5 PM.
 - **Sources:** [PHLPost: Postal ID requirements](https://phlpost.gov.ph/cpt-press-releases/phlpost-simplifies-postal-id-application-for-all/)
 
 #### New application
@@ -332,6 +340,7 @@ Steps:
 
 - **Where:** Office of the Election Officer kung saan ka registered
 - **Last checked:** 2026-12-22
+- **Contact:** COMELEC, [contact page](https://www.comelec.gov.ph/?r=ContactInformation). Iba-iba ang number kada COMELEC office.
 - **Sources:** [COMELEC: Voter's certification guidelines](https://www.comelec.gov.ph/?r=VoterRegistration%2FPressReleases%2F16June2020pr), [GMA News: Fee suspension](https://gmanetwork.com/news/topstories/nation/897095/comelec-suspends-voter-s-certification-fee-collection/story)
 
 #### Request
@@ -358,8 +367,9 @@ Steps:
 
 ### NBI Clearance (NBI)
 
-- **Where:** NBI clearance center na pinili mo online
+- **Where:** NBI clearance center na pinili mo [online](https://clearance.nbi.gov.ph/)
 - **Last checked:** 2026-12-22
+- **Contact:** NBI Clearance Center, (02) 8524-1277. Monday–Friday, 7 AM–5 PM.
 - **Sources:** [NBI Citizen's Charter](https://nbi.gov.ph/nbi-clearance/), [NBI Clearance portal](https://clearance.nbi.gov.ph/)
 
 #### Application
@@ -369,24 +379,25 @@ Time: Same day kung walang hit
 
 Requirements:
 
-- [ ] Online registration at appointment. Sa clearance.nbi.gov.ph lang.
+- [ ] Online registration at appointment. Sa [clearance.nbi.gov.ph](https://clearance.nbi.gov.ph/) lang.
 - [ ] Dalawang valid government IDs. Originals, hindi photocopy at hindi expired.
 - [ ] Reference number at proof of payment
 - [ ] *Kung first-time jobseeker ka:* Barangay certification (first-time jobseeker). Para ma-waive ang fee sa ilalim ng RA 11261.
 
 Steps:
 
-1. Mag-register at pumili ng branch at schedule sa clearance.nbi.gov.ph.
+1. Mag-register at pumili ng branch at schedule sa [clearance.nbi.gov.ph](https://clearance.nbi.gov.ph/).
 2. Bayaran ang fee gamit ang reference number.
 3. Pumunta sa branch para sa biometrics at litrato.
 4. Kunin ang clearance. Kapag may "hit", bumalik sa ibinigay na petsa.
 
-> *To confirm:* Hindi na-confirm ang current fee sa NBI. Sundin ang amount sa portal.  
+> *To confirm:* Hindi na-confirm ang current fee sa NBI. Sundin ang amount sa [portal](https://clearance.nbi.gov.ph/).  
 
 ### Police Clearance (PNP)
 
-- **Where:** Police station na pinili mo sa pnpclearance.ph
+- **Where:** Police station na pinili mo sa [pnpclearance.ph](https://pnpclearance.ph/)
 - **Last checked:** 2026-12-22
+- **Contact:** National Police Clearance, (02) 8723-0401. Local 7663. Monday–Friday, 8 AM–5 PM.
 - **Sources:** [National Police Clearance System](https://pnpclearance.ph/)
 
 #### In person
@@ -396,14 +407,14 @@ Time: Nag-iiba per station
 
 Requirements:
 
-- [ ] NPCS account at appointment. Sa pnpclearance.ph lang.
+- [ ] NPCS account at appointment. Sa [pnpclearance.ph](https://pnpclearance.ph/) lang.
 - [ ] Isang valid government ID. Original. May stations na humihingi ng dalawa, kaya magdala ng extra.
 - [ ] Reference number at proof of payment
 - [ ] *Kung first-time jobseeker ka:* Barangay certification (first-time jobseeker). Para ma-waive ang fee sa ilalim ng RA 11261.
 
 Steps:
 
-1. Mag-register sa pnpclearance.ph at kumpletuhin ang profile.
+1. Mag-register sa [pnpclearance.ph](https://pnpclearance.ph/) at kumpletuhin ang profile.
 2. Pumili ng station at schedule, tapos magbayad online.
 3. Pumunta para sa litrato, pirma at fingerprints.
 4. Kunin ang clearance.
@@ -422,7 +433,7 @@ Requirements:
 
 Steps:
 
-1. Mag-login sa pnpclearance.ph gamit ang dating account.
+1. Mag-login sa [pnpclearance.ph](https://pnpclearance.ph/) gamit ang dating account.
 2. Piliin ang non-appearance application.
 3. Magbayad at sundin ang instructions sa portal.
 
@@ -455,8 +466,9 @@ Steps:
 
 ### TIN (BIR)
 
-- **Where:** BIR ORUS (orus.bir.gov.ph) o Revenue District Office
+- **Where:** [BIR ORUS](https://orus.bir.gov.ph/) o Revenue District Office
 - **Last checked:** 2026-12-22
+- **Contact:** BIR, (02) 8538-3200
 - **Sources:** [BIR Checklist of Documentary Requirements 2025](https://bir-cdn.bir.gov.ph/BIR/pdf/CDR%20-%202025c.pdf)
 
 #### Employee
@@ -466,7 +478,7 @@ Time: Nag-iiba per RDO
 
 Requirements:
 
-- [ ] BIR Form 1902. 2 originals kung manual. Employer ang nag-a-apply para sa'yo sa ORUS.
+- [ ] BIR Form 1902. 2 originals kung manual. Employer ang nag-a-apply para sa'yo sa [ORUS](https://orus.bir.gov.ph/).
 - [ ] Government ID na may pangalan, address at birthday. 1 photocopy. PhilID, passport o driver's license.
 - [ ] *Kung walang address ang ID mo:* Proof of residence
 - [ ] *Kung married female:* Marriage contract. 1 photocopy.
@@ -476,7 +488,7 @@ Steps:
 
 1. Siguraduhing wala ka pang TIN. Bawal ang dalawa.
 2. Ibigay sa HR ang form at ID mo.
-3. Employer ang magsusumite sa BIR ORUS.
+3. Employer ang magsusumite sa [BIR ORUS](https://orus.bir.gov.ph/).
 4. Itago ang TIN na ibibigay sa'yo.
 
 #### No job yet (EO 98)
@@ -496,14 +508,15 @@ Requirements:
 Steps:
 
 1. Siguraduhing wala ka pang TIN. Bawal ang dalawa.
-2. Mag-apply sa ORUS o sa RDO na sakop ng address mo.
+2. Mag-apply sa [ORUS](https://orus.bir.gov.ph/) o sa RDO na sakop ng address mo.
 3. I-submit ang form at ID.
 4. Itago ang TIN na ibibigay sa'yo.
 
 ### SSS Number (SSS)
 
-- **Where:** Online sa sss.gov.ph o SSS branch
+- **Where:** Online sa [sss.gov.ph](https://www.sss.gov.ph/) o SSS branch
 - **Last checked:** 2026-12-22
+- **Contact:** SSS, 1455
 - **Sources:** [SSS: Required supporting documents](https://member.sss.gov.ph/members/rcsmi/RequiredDocuments.html), [SSS Citizen's Charter 2025](https://www.sss.gov.ph/wp-content/uploads/2025/06/SSS-Citizens-Charter-2025-1st-Edition.pdf)
 
 #### New SS number
@@ -520,7 +533,7 @@ Requirements:
 
 Steps:
 
-1. Mag-apply ng SS number online sa SSS website.
+1. Mag-apply ng SS number online sa [sss.gov.ph](https://www.sss.gov.ph/).
 2. I-upload ang birth certificate (JPEG o PDF, hanggang 3 MB).
 3. I-save ang SS number slip at E-1 form.
 4. Hintayin ang approval para maging permanent ang status.
@@ -531,6 +544,7 @@ Steps:
 
 - **Where:** PhilHealth Local Health Insurance Office (LHIO)
 - **Last checked:** 2026-12-22
+- **Contact:** PhilHealth, (02) 8662-2588. Bukas 24/7.
 - **Sources:** [PhilHealth Citizen's Charter 2024](https://www.philhealth.gov.ph/arta/articles/handbook/external/PhilHealthRegionalOffice_ExternalServices_PCC2024Volume11_1stEdition.pdf)
 
 #### New member
@@ -549,15 +563,16 @@ Requirements:
 
 Steps:
 
-1. I-download o kunin ang PMRF at fill-upan.
+1. I-download ang PMRF sa [PhilHealth site](https://www.philhealth.gov.ph/downloads/) o kunin sa LHIO, at fill-upan.
 2. Pumunta sa LHIO at kumuha ng queue number.
 3. I-submit ang form at documents.
 4. Kunin ang MDR at PhilHealth ID.
 
 ### Pag-IBIG (Pag-IBIG Fund)
 
-- **Where:** Virtual Pag-IBIG o Pag-IBIG branch
+- **Where:** [Virtual Pag-IBIG](https://www.pagibigfundservices.com/virtualpagibig/) o Pag-IBIG branch
 - **Last checked:** 2026-12-22
+- **Contact:** Pag-IBIG, (02) 8724-4244. Bukas 24/7.
 - **Sources:** [Pag-IBIG Fund](https://www.pagibigfund.gov.ph/), [Virtual Pag-IBIG FAQs](https://www.pagibigfundservices.com/virtualpagibig/FAQs.aspx)
 
 #### MID number
@@ -567,12 +582,12 @@ Time: Mga 2–3 working days
 
 Requirements:
 
-- [ ] Member's Data Form (MDF) **(unverified)**. Pwedeng online o sa branch.
+- [ ] Member's Data Form (MDF) **(unverified)**. Pwedeng [online](https://www.pagibigfundservices.com/virtualpagibig/) o sa branch.
 - [ ] Valid ID **(unverified)**. Original at photocopy kung sa branch.
 
 Steps:
 
-1. Mag-register online at i-save ang Registration Tracking Number (RTN).
+1. Mag-register sa [Virtual Pag-IBIG](https://www.pagibigfundservices.com/virtualpagibig/) at i-save ang Registration Tracking Number (RTN).
 2. Bumalik matapos ang 2–3 working days para i-check ang permanent MID.
 3. Itago ang 12-digit MID number mo.
 
@@ -591,7 +606,7 @@ Requirements:
 
 Steps:
 
-1. Tawagan ang branch kung nag-i-issue sila ng card.
+1. Tawagan ang [Pag-IBIG hotline](tel:+63287244244) o branch mo kung nag-i-issue sila ng card.
 2. I-submit ang form at ID, tapos magbayad.
 3. Magpa-biometrics at kunin ang card.
 
@@ -631,6 +646,7 @@ Steps:
 
 - **Where:** CSC Regional o Field Office, o online filing ng region mo
 - **Last checked:** 2026-12-22
+- **Contact:** CSC, [contact page](https://csc.gov.ph/contact-us). Iba-iba ang number kada region. Piliin ang CSC office mo.
 - **Sources:** [CSC: Announcement para sa 14 March 2027 exam](https://www.csc.gov.ph/examination-advisories/examination-announcement-no-06-s-2026-career-service-examination-pen-and-paper-test-for-professional-and-sub-professional-levels-14-march-2027), [CSC: Modes of filing](https://www.csc.gov.ph/examination-advisories/examination-announcement-no-07-s-2026-modes-of-filing-application-for-the-14-march-2027-cse-ppt), [CSC: August 2026 results at claiming rules](https://csc.gov.ph/phocadownload/userupload/erpo/advisories/2026/ExamAdvisory_2026_17_Release%20of%2009%20Aug%202026%20CSE-PPT%20Results_orig%20signed.pdf), [CSC: Honor Graduate Eligibility](https://csc.gov.ph/special-eligibilities/honor-graduate-eligibility)
 
 #### Apply for the exam
@@ -648,8 +664,8 @@ Requirements:
 
 Steps:
 
-1. I-check ang exam announcement at filing period sa csc.gov.ph.
-2. Alamin kung eServe o OCSEAS ang gamit ng region mo.
+1. I-check ang exam announcement at filing period sa [csc.gov.ph](https://www.csc.gov.ph/).
+2. Alamin sa [listahan ng CSC](https://www.csc.gov.ph/examination-advisories/examination-announcement-no-07-s-2026-modes-of-filing-application-for-the-14-march-2027-cse-ppt) kung eServe o OCSEAS ang gamit ng region mo.
 3. Mag-file ng application at magbayad. Mauubos ang slots, kaya agahan.
 4. I-check ang school assignment bago ang exam.
 5. Sa exam day, magdala ng valid ID at black ballpen.
@@ -664,7 +680,7 @@ Time: Tingnan ang claiming date sa advisory
 
 Requirements:
 
-- [ ] Pumasa sa Career Service Exam. I-check ang results sa CSC website.
+- [ ] Pumasa sa Career Service Exam. I-check ang results sa [CSC website](https://www.csc.gov.ph/).
 - [ ] Original valid ID. Mas mabuti kung pareho sa ginamit mo noong nag-file.
 - [ ] Personal na pagkuha. Hindi puwede ang representative.
 - [ ] *Kung nasa ibang region ka na:* Written request sa CSC office ng testing center mo. Sabihin ang dahilan at kung saang CSC office mo gustong kunin.
@@ -695,7 +711,7 @@ Requirements:
 
 Steps:
 
-1. I-download ang tamang form sa CSC website.
+1. I-download ang tamang form sa [CSC website](https://csc.gov.ph/special-eligibilities/honor-graduate-eligibility).
 2. I-submit ang requirements sa CSC office na may sakop sa school mo.
 3. Hintayin ang evaluation.
 4. Personal na kunin ang Certificate of Eligibility.
@@ -705,8 +721,9 @@ Steps:
 
 ### PRC Board Exam (PRC)
 
-- **Where:** Online sa online.prc.gov.ph, tapos sa PRC Regional Office
+- **Where:** Online sa [online.prc.gov.ph](https://online.prc.gov.ph/), tapos sa PRC Regional Office
 - **Last checked:** 2026-12-22
+- **Contact:** PRC, (02) 5310-0026. General inquiries.
 - **Sources:** [PRC Citizen's Charter 2026](https://www.prc.gov.ph/sites/default/files/Professional_Regulation_Commission_2026_1st_Edition_Citizens_Charter.pdf), [PRC: List of requirements per profession](https://www.prc.gov.ph/list-of-requirements), [PRC FAQs](https://www.prc.gov.ph/uploaded/documents/mprcFAQs_v2.pdf)
 
 #### First-timer
@@ -716,24 +733,24 @@ Time: Mga 30 minuto sa PRC, hindi kasama ang pila
 
 Requirements:
 
-- [ ] System-generated application form. Galing sa LERIS account mo sa online.prc.gov.ph.
+- [ ] System-generated application form. Galing sa LERIS account mo sa [online.prc.gov.ph](https://online.prc.gov.ph/).
 - [ ] Transcript of records (TOR). Original at photocopy. May scanned photo, graduation date, at remarks na "For PRC Purposes Only" o "For Board Examination Purposes".
 - [ ] PSA birth certificate. Original at photocopy. Kung malabo, magdala ng Form 102 galing sa Local Civil Registrar.
 - [ ] Documentary stamp
 - [ ] *Kung married female:* PSA marriage certificate
 - [ ] *Kung hinihingi ng board ng profession mo:* Valid NBI clearance
-- [ ] *Kung nakalista sa board ng profession mo:* Ibang documents para sa profession mo. Hal. diploma, ID photos o certificates. Nasa PRC List of Requirements.
+- [ ] *Kung nakalista sa board ng profession mo:* Ibang documents para sa profession mo. Hal. diploma, ID photos o certificates. Nasa [PRC List of Requirements](https://www.prc.gov.ph/list-of-requirements).
 - [ ] *Kung sa abroad ka nag-graduate:* CHED Certificate of Equivalency
 
 Steps:
 
 1. I-check ang exam schedule, deadline at listahan ng requirements ng profession mo.
-2. Gumawa ng LERIS account, i-upload ang documents at magbayad online.
+2. Gumawa ng [LERIS account](https://online.prc.gov.ph/), i-upload ang documents at magbayad online.
 3. Dalhin ang form at requirements sa PRC sa araw ng appointment.
 4. Kunin ang Notice of Admission (NOA) at itago ito.
 5. I-check ang room assignment bago ang exam.
 
-> *To confirm:* Nag-iiba ang requirements kada profession, kaya buksan ang PRC List of Requirements.  
+> *To confirm:* Nag-iiba ang requirements kada profession, kaya buksan ang [PRC List of Requirements](https://www.prc.gov.ph/list-of-requirements).  
 
 #### Repeater
 
@@ -742,7 +759,7 @@ Time: Mga 30 minuto sa PRC, hindi kasama ang pila
 
 Requirements:
 
-- [ ] System-generated application form. Bagong application sa online.prc.gov.ph.
+- [ ] System-generated application form. Bagong application sa [online.prc.gov.ph](https://online.prc.gov.ph/).
 - [ ] Notice of Admission o proof ng huling exam
 - [ ] *Kung married female:* PSA marriage certificate
 - [ ] *Kung hinihingi ng board ng profession mo:* Valid NBI clearance
@@ -753,16 +770,17 @@ Requirements:
 Steps:
 
 1. I-check ang rules para sa repeaters ng profession mo.
-2. Mag-apply at magbayad sa online.prc.gov.ph.
+2. Mag-apply at magbayad sa [online.prc.gov.ph](https://online.prc.gov.ph/).
 3. I-submit ang documents kung hinihingi.
 4. Kunin ang Notice of Admission (NOA).
 
-> *To confirm:* Nag-iiba ang requirements kada profession, kaya buksan ang PRC List of Requirements.  
+> *To confirm:* Nag-iiba ang requirements kada profession, kaya buksan ang [PRC List of Requirements](https://www.prc.gov.ph/list-of-requirements).  
 
 ### PRC ID (PRC)
 
-- **Where:** Online sa online.prc.gov.ph, tapos sa PRC Regional Office
+- **Where:** Online sa [online.prc.gov.ph](https://online.prc.gov.ph/), tapos sa PRC Regional Office
 - **Last checked:** 2026-12-22
+- **Contact:** PRC, (02) 5310-0026. General inquiries.
 - **Sources:** [PRC Citizen's Charter 2026](https://www.prc.gov.ph/sites/default/files/Professional_Regulation_Commission_2026_1st_Edition_Citizens_Charter.pdf), [PRC: Renewal of Professional ID](https://www.prc.gov.ph/renewal-professional-id-card)
 
 #### New professional
@@ -772,14 +790,14 @@ Time: Mga 1 oras, hindi kasama ang pila
 
 Requirements:
 
-- [ ] Screenshot ng system-generated registration form. Galing sa online.prc.gov.ph.
+- [ ] Screenshot ng system-generated registration form. Galing sa [online.prc.gov.ph](https://online.prc.gov.ph/).
 - [ ] Valid government ID
 - [ ] *Kung real estate broker o appraiser:* Surety bond. Notarized certificate of employment naman kung appraiser na government employee.
 - [ ] *Kung agricultural and biosystems engineer, environmental planner o interior designer:* Resibo ng membership fee
 
 Steps:
 
-1. Mag-login sa LERIS, piliin ang Initial Registration at magbayad.
+1. Mag-login sa [LERIS](https://online.prc.gov.ph/), piliin ang Initial Registration at magbayad.
 2. Pumunta sa PRC sa appointment mo dala ang requirements.
 3. Pumirma at maglagay ng thumbmark.
 4. Kunin ang PRC ID at Certificate of Registration.
@@ -793,7 +811,7 @@ Time: Nag-iiba kung pickup o delivery
 Requirements:
 
 - [ ] PRC ID na expired o mag-e-expire sa loob ng 1 taon
-- [ ] System-generated renewal form. Galing sa online.prc.gov.ph.
+- [ ] System-generated renewal form. Galing sa [online.prc.gov.ph](https://online.prc.gov.ph/).
 - [ ] CPD certificates. Kung kulang ang units, pumirma ng CPD undertaking. Kung OFW, puwedeng proof of overseas work ang kapalit.
 - [ ] *Kung criminologist, interior designer o pharmacist:* Certificate of Good Standing
 - [ ] *Kung real estate professional:* Surety bond
@@ -801,7 +819,7 @@ Requirements:
 
 Steps:
 
-1. Mag-login sa LERIS at piliin ang Renewal.
+1. Mag-login sa [LERIS](https://online.prc.gov.ph/) at piliin ang Renewal.
 2. Pumili ng pickup o delivery, tapos magbayad.
 3. I-submit ang requirements sa PRC kung pickup.
 4. Kunin o hintayin ang bagong ID.
@@ -815,13 +833,13 @@ Time: Tingnan sa LERIS
 
 Requirements:
 
-- [ ] System-generated action sheet. Galing sa online.prc.gov.ph.
+- [ ] System-generated action sheet. Galing sa [online.prc.gov.ph](https://online.prc.gov.ph/).
 - [ ] Valid PRC ID. Puwede ang electronic PRC ID.
 - [ ] *Kung representative ang kukuha:* Authorization at ID ng representative
 
 Steps:
 
-1. Mag-login sa online.prc.gov.ph at piliin ang certification.
+1. Mag-login sa [online.prc.gov.ph](https://online.prc.gov.ph/) at piliin ang certification.
 2. Magbayad at i-save ang action sheet.
 3. Kunin ang certificate sa PRC office na pinili mo.
 
@@ -829,8 +847,9 @@ Steps:
 
 ### NAPOLCOM Exam (NAPOLCOM)
 
-- **Where:** napolcom.gov.ph para mag-register, tapos sa NAPOLCOM Regional Office
+- **Where:** [napolcom-noss.org](https://napolcom-noss.org/) para mag-register, tapos sa NAPOLCOM Regional Office
 - **Last checked:** 2026-12-22
+- **Contact:** NAPOLCOM, (02) 8899-9074. Para ito sa problema sa online registration.
 - **Sources:** [PIA: PNP exams sa Central Luzon (2026)](https://pia.gov.ph/news/napolcom-invites-central-luzon-residents-to-apply-for-pnp-exams/), [PIA: 2026 PNP entrance at promotional exams](https://pia.gov.ph/news/napolcom-sets-2026-pnp-entrance-promotional-exams/), [NAPOLCOM](https://napolcom.gov.ph/)
 
 #### PNP Entrance Exam
@@ -851,7 +870,7 @@ Requirements:
 Steps:
 
 1. Bantayan ang registration dates. Ilang araw lang itong bukas.
-2. Mag-register sa online scheduling system ng napolcom.gov.ph.
+2. Mag-register sa [napolcom-noss.org](https://napolcom-noss.org/), ang online scheduling system ng NAPOLCOM.
 3. Pumunta sa regional office sa schedule mo dala ang requirements.
 4. Magbayad at kunin ang Notice of Admission.
 
@@ -861,6 +880,7 @@ Steps:
 
 - **Where:** TESDA-accredited assessment center
 - **Last checked:** 2026-12-22
+- **Contact:** TESDA, 8887-7777
 - **Sources:** [TESDA: Steps in applying for assessment](https://tesda.gov.ph/about/tesda/46), [TESDA Citizen's Charter 2024](https://tesda.gov.ph/Uploads/File/GOOD%20GOVERNANCE/Citizens%20Charter%202020/TESDA%20Citizens%20Charter%202024.pdf)
 
 #### Assessment
@@ -870,7 +890,7 @@ Time: Mga 7 working days ang NC matapos mag-apply
 
 Requirements:
 
-- [ ] Accomplished application form. Makukuha sa assessment center o TESDA website.
+- [ ] Accomplished application form. Makukuha sa assessment center o [TESDA website](https://www.tesda.gov.ph/).
 - [ ] Self-Assessment Guide. Para sa qualification na kukunin mo.
 - [ ] Passport-size photos. White background, may collar. Itanong kung ilan at kung kailangan ng name tag.
 - [ ] *Kung hinihingi ng assessment center:* PSA birth certificate. Photocopy.
@@ -888,8 +908,9 @@ Steps:
 
 ### Bar Exam (Supreme Court)
 
-- **Where:** Online sa BARISTA, tapos hard copies sa Office of the Bar Confidant
+- **Where:** Online sa [BARISTA](https://portal.judiciary.gov.ph/), tapos hard copies sa Office of the Bar Confidant
 - **Last checked:** 2026-12-22
+- **Contact:** Office of the Bar Confidant, (02) 8552-9690. Helpdesk para sa 2027 Bar.
 - **Sources:** [Supreme Court: 2027 Bar Bulletin No. 2](https://sc.judiciary.gov.ph/wp-content/uploads/2026/12/2027PBE_BB2.pdf), [Supreme Court: 2027 Bar FAQ](https://sc.judiciary.gov.ph/wp-content/uploads/2026/12/2027PBE_BB2_FAQ.pdf)
 
 #### 2027 application
@@ -911,8 +932,8 @@ Requirements:
 
 Steps:
 
-1. Gumawa ng Philippine Judiciary Platform account gamit ang personal email.
-2. Sagutan ang form at i-upload ang documents sa BARISTA.
+1. Gumawa ng [Philippine Judiciary Platform account](https://portal.judiciary.gov.ph/) gamit ang personal email.
+2. Sagutan ang form at i-upload ang documents sa [BARISTA](https://portal.judiciary.gov.ph/).
 3. Bayaran ang fee sa BARISTA lang.
 4. I-print, pirmahan at ipa-notaryo ang application form.
 5. I-submit ang hard copies sa loob ng 10 calendar days mula sa email notification.
@@ -1112,8 +1133,9 @@ Steps:
 
 ### DTI Business Name (DTI)
 
-- **Where:** Online sa bnrs.dti.gov.ph o DTI Negosyo Center
+- **Where:** Online sa [bnrs.dti.gov.ph](https://bnrs.dti.gov.ph/) o DTI Negosyo Center
 - **Last checked:** 2026-12-22
+- **Contact:** DTI BNRS Help Desk, 0917-863-0669. Puwede rin sa DTI hotline na [1-384](tel:1384).
 - **Sources:** [DTI BNRS FAQ](https://bnrs.dti.gov.ph/faq)
 
 #### New registration
@@ -1132,7 +1154,7 @@ Requirements:
 
 Steps:
 
-1. I-check kung available ang name sa bnrs.dti.gov.ph.
+1. I-check kung available ang name sa [bnrs.dti.gov.ph](https://bnrs.dti.gov.ph/).
 2. Fill-upan ang registration at piliin ang scope.
 3. Magbayad online at i-save ang reference code.
 4. I-download ang certificate sa Transaction Inquiry.

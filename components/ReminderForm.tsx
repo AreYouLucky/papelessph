@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import type { Paper } from "@/data/types";
 import { saveReminder, type Reminder } from "@/lib/storage";
 
@@ -23,11 +23,15 @@ export function ReminderForm({
   onClose: () => void;
 }) {
   const id = useId();
+  const form = useRef<HTMLFormElement>(null);
   const [title, setTitle] = useState(reminder?.title ?? (paper ? `Asikasuhin ang ${paper.name}` : ""));
   const [date, setDate] = useState(() => (reminder ? toDate(new Date(reminder.at)) : ""));
   const [time, setTime] = useState(() => (reminder ? toTime(new Date(reminder.at)) : "08:00"));
   const [note, setNote] = useState(reminder?.note ?? "");
   const [error, setError] = useState("");
+
+  // The button that opened this form is gone, so keep keyboard focus here.
+  useEffect(() => form.current?.focus(), []);
 
   function pick(days: number) {
     const d = new Date();
@@ -53,7 +57,14 @@ export function ReminderForm({
   }
 
   return (
-    <form onSubmit={submit} noValidate className="mt-3 grid gap-3">
+    <form
+      ref={form}
+      tabIndex={-1}
+      aria-label="Reminder"
+      onSubmit={submit}
+      noValidate
+      className="grid max-w-[34rem] gap-4 outline-none"
+    >
       <div>
         <label htmlFor={`${id}-title`} className="font-bold">
           Ano ang ipapaalala?
@@ -72,13 +83,13 @@ export function ReminderForm({
             key={p.name}
             type="button"
             onClick={() => pick(p.days)}
-            className="min-h-11 cursor-pointer rounded-full border-2 border-ink bg-paper px-4 font-bold hover:bg-peach-soft"
+            className="btn min-h-11 text-base"
           >
             {p.name}
           </button>
         ))}
       </div>
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+      <div className="grid gap-3 sm:grid-cols-2">
         <div>
           <label htmlFor={`${id}-date`} className="font-bold">
             Petsa
@@ -123,8 +134,8 @@ export function ReminderForm({
           {error}
         </p>
       )}
-      <div className="flex flex-wrap items-center gap-4">
-        <button type="submit" className="btn btn-primary">
+      <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 sm:justify-start">
+        <button type="submit" className="btn btn-primary w-full sm:w-auto">
           I-save ang reminder
         </button>
         <button type="button" className="text-link min-h-11" onClick={onClose}>

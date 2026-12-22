@@ -1,4 +1,4 @@
-type Pose = "wave" | "happy" | "alert" | "oops";
+export type Pose = "wave" | "happy" | "alert" | "oops";
 
 const INK = "#46302b";
 
@@ -11,11 +11,11 @@ function Limb({ d, className }: { d: string; className?: string }) {
   );
 }
 
-/** Papel, the PapelessPH paper buddy. */
+/** Cody, the PapelessPH paper buddy. */
 export function Mascot({ pose = "wave", className }: { pose?: Pose; className?: string }) {
   const happy = pose === "happy";
   return (
-    <svg viewBox="0 0 260 270" className={`papel ${className ?? ""}`} role="img" aria-label="Papel, ang paper buddy">
+    <svg viewBox="0 0 260 270" className={`cody ${className ?? ""}`} role="img" aria-label="Cody, ang paper buddy">
       <ellipse cx="128" cy="257" rx="66" ry="8" fill={INK} opacity="0.14" />
 
       <Limb d="M104 208 V240" />

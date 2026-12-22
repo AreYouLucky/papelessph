@@ -1,55 +1,75 @@
 @import "tailwindcss";
+@import "./envelope.css";
 
 @theme inline {
-  --color-mint: #cfeedd;
-  --color-mint-deep: #8fd4b3;
-  --color-leaf: #1f6b4c;
-  --color-paper: #fffaf0;
-  --color-line: #ead9c3;
-  --color-peach: #ffb48f;
-  --color-peach-soft: #ffe3d3;
-  --color-butter: #ffe59a;
-  --color-ink: #46302b;
-  --color-ink-soft: #725952;
-  --color-berry: #b3333f;
-  --font-sans: var(--font-nunito);
-  --font-display: var(--font-baloo);
+  --color-print: #1558ab;
+  --color-film: #dcebfa;
+  --color-film-soft: #e8f2fc;
+  --color-film-deep: #9cc7f2;
+  --color-paper: #ffffff;
+  --color-line: #bdd3ea;
+  --color-go: #1f6b4c;
+  --color-coral: #ffb8a6;
+  --color-note: #ffe28a;
+  --color-ink: #12355e;
+  --color-ink-soft: #46617e;
+  --color-berry: #b3261e;
+  --font-sans: var(--font-hanken);
+  --font-display: var(--font-gabarito);
 }
 
 :root {
   color-scheme: light;
+  --logo-ink: #46302b;
+  --logo-ph: #1f6b4c;
+  --ring: var(--color-print);
 }
 
 html {
   scroll-behavior: smooth;
+  scrollbar-color: #7fa9d6 var(--color-film);
 }
 
 body {
-  background-color: var(--color-mint);
-  background-image: radial-gradient(#ffffff99 2px, transparent 2.5px);
-  background-size: 28px 28px;
+  background-color: var(--color-film);
   color: var(--color-ink);
-  font-family: var(--font-nunito), system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
 }
 
 h1,
 h2,
 h3 {
-  font-family: var(--font-baloo), system-ui, sans-serif;
-  line-height: 1.12;
+  font-family: var(--font-gabarito), system-ui, sans-serif;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
   text-wrap: balance;
 }
 
+p,
+li {
+  text-wrap: pretty;
+}
+
 :focus-visible {
-  outline: 3px solid var(--color-leaf);
+  outline: 3px solid var(--ring);
   outline-offset: 3px;
+}
+
+::selection {
+  background: var(--color-go);
+  color: #fff;
+}
+
+input,
+textarea {
+  caret-color: var(--color-go);
 }
 
 @layer components {
   .sheet {
     background: var(--color-paper);
-    border: 2.5px solid var(--color-ink);
-    border-radius: 1.5rem;
+    border: 1.5px solid var(--color-line);
+    border-radius: 0.5rem;
   }
 
   .btn {
@@ -57,32 +77,43 @@ h3 {
     min-height: 3rem;
     align-items: center;
     justify-content: center;
+    text-align: center;
+    text-wrap: balance;
     gap: 0.5rem;
     padding: 0.5rem 1.25rem;
-    border: 2.5px solid var(--color-ink);
-    border-radius: 999px;
+    border: 2px solid var(--color-ink);
+    border-radius: 0.5rem;
     background: var(--color-paper);
-    font-weight: 800;
+    font-family: var(--font-gabarito), system-ui, sans-serif;
+    font-size: 1.125rem;
+    font-weight: 700;
     cursor: pointer;
-    box-shadow: 0 4px 0 var(--color-ink);
-    transition:
-      transform 120ms ease-out,
-      box-shadow 120ms ease-out;
+    transition: background-color 160ms ease-out;
+  }
+  .btn:hover {
+    background: var(--color-film-soft);
   }
   .btn:active {
-    transform: translateY(4px);
-    box-shadow: 0 0 0 var(--color-ink);
+    background: var(--color-film);
   }
   .btn-primary {
-    background: var(--color-peach);
+    border-color: transparent;
+    background: var(--color-go);
+    color: #fff;
+  }
+  .btn-primary:hover {
+    background: #27805b;
+  }
+  .btn-primary:active {
+    background: #17543b;
   }
 
   .field {
     width: 100%;
     min-height: 3rem;
     padding: 0.5rem 1rem;
-    border: 2.5px solid var(--color-ink);
-    border-radius: 1rem;
+    border: 2px solid var(--color-ink);
+    border-radius: 0.5rem;
     background: #fff;
     font-size: 1rem;
   }
@@ -103,34 +134,34 @@ dialog {
   color: inherit;
 }
 dialog::backdrop {
-  background: #46302b80;
+  background: #0b233f99;
 }
 
 /* Mascot */
-.papel * {
+.cody * {
   transform-box: fill-box;
 }
-.papel .bob {
-  animation: papel-bob 3s ease-in-out infinite;
+.cody .bob {
+  animation: cody-bob 3s ease-in-out infinite;
 }
-.papel .eyes {
+.cody .eyes {
   transform-origin: center;
-  animation: papel-blink 4.5s infinite;
+  animation: cody-blink 4.5s infinite;
 }
-.papel .arm-wave {
+.cody .arm-wave {
   transform-origin: 0% 100%;
-  animation: papel-wave 1.8s ease-in-out infinite;
+  animation: cody-wave 1.8s ease-in-out infinite;
 }
-.papel .bell {
+.cody .bell {
   transform-origin: 50% 0%;
-  animation: papel-ring 1s ease-in-out infinite;
+  animation: cody-ring 1s ease-in-out infinite;
 }
-@keyframes papel-bob {
+@keyframes cody-bob {
   50% {
     transform: translateY(-5px);
   }
 }
-@keyframes papel-blink {
+@keyframes cody-blink {
   0%,
   94%,
   100% {
@@ -140,7 +171,7 @@ dialog::backdrop {
     transform: scaleY(0.08);
   }
 }
-@keyframes papel-wave {
+@keyframes cody-wave {
   0%,
   60%,
   100% {
@@ -154,7 +185,7 @@ dialog::backdrop {
     transform: rotate(-10deg);
   }
 }
-@keyframes papel-ring {
+@keyframes cody-ring {
   25% {
     transform: rotate(14deg);
   }

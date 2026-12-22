@@ -2,30 +2,67 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import type { Paper, Requirement } from "@/data/types";
+import { contacts } from "@/data/contacts";
+import type { Contact, Paper, Requirement } from "@/data/types";
+import { formatWhen } from "@/lib/calendar";
 import { getProgress } from "@/lib/progress";
 import { nicknameStore, progressStore, remindersStore, saveProgress } from "@/lib/storage";
-import { formatWhen } from "@/lib/calendar";
+import { Envelope } from "./Envelope";
+import { KeepNames, LinkedText } from "./LinkedText";
 import { Mascot } from "./Mascot";
 import { ReminderForm } from "./ReminderForm";
 
 function CheckItem({ item, checked, onToggle }: { item: Requirement; checked: boolean; onToggle: () => void }) {
   return (
     <li>
-      <label className="flex cursor-pointer gap-3 rounded-2xl p-3 hover:bg-peach-soft">
-        <input type="checkbox" checked={checked} onChange={onToggle} className="mt-0.5 size-6 shrink-0 accent-leaf" />
+      <label className="tick-row">
+        <input type="checkbox" checked={checked} onChange={onToggle} />
         <span>
-          {item.when && <span className="block text-sm font-bold text-leaf">{item.when}</span>}
-          <span className={`font-bold ${checked ? "text-ink-soft line-through" : ""}`}>{item.label}</span>
-          {item.unverified && (
-            <span className="ml-2 rounded-full bg-butter px-2 py-0.5 text-sm font-bold whitespace-nowrap">
-              I-confirm muna
+          {item.when && <span className="block font-bold text-print">{item.when}</span>}
+          <span className="font-display text-lg leading-snug font-bold">{item.label}</span>
+          {item.unverified && <span className="tick-tag">I-confirm muna</span>}
+          {item.hint && (
+            <span className="block text-ink-soft">
+              <LinkedText>{item.hint}</LinkedText>
             </span>
           )}
-          {item.hint && <span className="block text-ink-soft">{item.hint}</span>}
         </span>
       </label>
     </li>
+  );
+}
+
+function CallIssuer({ contact }: { contact?: Contact }) {
+  if (!contact) {
+    return (
+      <>
+        <h3 className="mt-6 text-lg font-bold">Tumawag muna</h3>
+        <p>Iba-iba ang number kada lugar. Hanapin ito sa website o Facebook page ng barangay o city hall mo.</p>
+      </>
+    );
+  }
+  const byPhone = "tel" in contact;
+  return (
+    <>
+      <h3 className="mt-6 text-lg font-bold">
+        Tawagan ang <span translate="no">{contact.who}</span>
+      </h3>
+      <a
+        href={byPhone ? `tel:${contact.tel}` : contact.url}
+        className="btn mt-2 w-full sm:w-auto"
+        {...(!byPhone && { target: "_blank", rel: "noopener noreferrer" })}
+      >
+        <svg viewBox="0 0 24 24" className="size-5 shrink-0" fill="none" stroke="currentColor" strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+          <path d="M5 3.500h4l1.800 4.800-2.500 1.800a12 12 0 0 0 5.600 5.600l1.800-2.500 4.800 1.800v4a1.800 1.800 0 0 1-2 1.800A16.500 16.500 0 0 1 3.200 5.500a1.800 1.800 0 0 1 1.800-2z" />
+        </svg>
+        {byPhone ? contact.phone : "Tingnan ang mga number"}
+      </a>
+      {contact.note && (
+        <p className="mt-2 text-ink-soft">
+          <LinkedText>{contact.note}</LinkedText>
+        </p>
+      )}
+    </>
   );
 }
 
@@ -45,7 +82,7 @@ export function Checklist({ paper }: { paper: Paper }) {
     save(variant.id, done.includes(label) ? done.filter((d) => d !== label) : [...done, label]);
 
   const renderItems = (items: Requirement[]) => (
-    <ul className="mt-2 -ml-3">
+    <ul>
       {items.map((item) => (
         <CheckItem
           key={item.label}
@@ -58,148 +95,139 @@ export function Checklist({ paper }: { paper: Paper }) {
   );
 
   return (
-    <>
-      <Link href="/papers" className="text-link flex min-h-11 w-fit items-center">
+    <Envelope wide pose={complete ? "happy" : "wave"}>
+      <Link href="/papers" className="text-link -mt-2.5 flex min-h-11 w-fit items-center sm:mt-0">
         Lahat ng papel
       </Link>
-      <h1 className="mt-1 text-4xl font-extrabold sm:text-5xl">
-        <span aria-hidden>{paper.emoji}</span> {paper.name}
+      <h1 translate="no" className="font-extrabold break-words sm:mt-1">
+        {paper.name}
       </h1>
       <p className="mt-2 text-lg">{paper.blurb}</p>
 
       {paper.variants.length > 1 && (
-        <div className="mt-5 flex flex-wrap gap-2" role="group" aria-label="Uri ng application">
+        <div className="paper-tabs paper-tabs-wrap" role="group" aria-label="Uri ng application">
           {paper.variants.map((v) => (
-            <button
-              key={v.id}
-              type="button"
-              aria-pressed={v.id === variant.id}
-              onClick={() => save(v.id)}
-              className={`min-h-11 cursor-pointer rounded-full border-2 border-ink px-4 font-bold ${
-                v.id === variant.id ? "bg-ink text-paper" : "bg-paper hover:bg-peach-soft"
-              }`}
-            >
+            <button key={v.id} type="button" aria-pressed={v.id === variant.id} onClick={() => save(v.id)}>
               {v.name}
             </button>
           ))}
         </div>
       )}
 
-      <div className="mt-6 grid items-start gap-5 lg:grid-cols-[1.5fr_1fr]">
-        <div className="sheet relative p-5 sm:p-7">
-          <div className="flex items-end justify-between gap-3">
-            <h2 className="text-2xl font-bold">Mga kailangan</h2>
-            <p className="font-extrabold" role="status">
-              {count} / {total}
-            </p>
+      <dl className="paper-facts">
+        {[
+          ["Bayad", variant.fee],
+          ["Gaano katagal", variant.time],
+          ["Saan pupunta", paper.where],
+        ].map(([term, detail]) => (
+          <div key={term}>
+            <dt>{term}</dt>
+            <dd>
+              <LinkedText>{detail}</LinkedText>
+            </dd>
           </div>
-          <div className="mt-2 h-4 overflow-hidden rounded-full border-2 border-ink bg-white" aria-hidden>
-            <div
-              className="h-full origin-left bg-mint-deep transition-transform duration-300"
-              style={{ transform: `scaleX(${count / total})` }}
-            />
-          </div>
+        ))}
+      </dl>
 
+      <section className="paper-group" aria-labelledby="needs">
+        <div>
+          <h2 id="needs">Mga kailangan</h2>
+          <p className="mt-1 font-bold text-go" role="status">
+            {complete ? "Kumpleto" : `${count} sa ${total} handa`}
+          </p>
+          <div className="paper-meter" aria-hidden>
+            <div style={{ transform: `scaleX(${count / total})` }} />
+          </div>
+        </div>
+        <div>
           {renderItems(core)}
-
-          {conditional.length > 0 && (
-            <>
-              <h3 className="mt-5 text-xl font-bold">Kung applicable sa&apos;yo</h3>
-              {renderItems(conditional)}
-            </>
-          )}
-
           {complete && (
-            <div className="mt-5 flex flex-wrap items-center gap-4 border-t-2 border-dashed border-line pt-5">
-              <Mascot pose="happy" className="w-24" />
-              <div className="flex-1">
-                <span className="stamp font-display inline-block rounded-lg border-4 border-leaf px-3 text-2xl font-extrabold text-leaf">
+            <div className="paper-complete">
+              <Mascot pose="happy" className="w-20 shrink-0" />
+              <div>
+                <span className="stamp font-display inline-block rounded-md border-[3px] border-go px-2.5 text-xl font-extrabold text-go">
                   KUMPLETO!
                 </span>
-                <p className="mt-3 font-bold break-words">
+                <p className="mt-2.5 text-lg font-bold break-words">
                   Ang galing mo{nickname ? `, ${nickname}` : ""}! Ready ka nang pumunta.
                 </p>
               </div>
             </div>
           )}
-
           {done.length > 0 && (
-            <button type="button" className="text-link mt-3 min-h-11" onClick={() => save(variant.id, [])}>
+            <button type="button" className="text-link min-h-11" onClick={() => save(variant.id, [])}>
               I-reset ang checklist
             </button>
           )}
         </div>
+      </section>
 
-        <div className="grid gap-5">
-          <section className="sheet p-5">
-            <dl className="grid gap-3">
-              {[
-                ["Fee", variant.fee],
-                ["Gaano katagal", variant.time],
-                ["Saan pupunta", paper.where],
-              ].map(([term, detail]) => (
-                <div key={term}>
-                  <dt className="font-extrabold">{term}</dt>
-                  <dd>{detail}</dd>
-                </div>
-              ))}
-            </dl>
-          </section>
-
-          <section className="sheet bg-butter p-5">
-            <h2 className="text-xl font-bold">Reminder</h2>
-            {reminders.map((r) => (
-              <p key={r.id} className="mt-2 font-bold break-words">
-                {r.title}
-                <span className="block font-normal">{formatWhen(r.at)}</span>
-              </p>
-            ))}
-            {showForm ? (
-              <ReminderForm paper={paper} onClose={() => setShowForm(false)} />
-            ) : (
-              <>
-                {reminders.length === 0 && <p className="mt-1">May schedule ka na? Ipapaalala ko sa&apos;yo.</p>}
-                <button type="button" className="btn mt-3" onClick={() => setShowForm(true)}>
-                  Magdagdag ng reminder
-                </button>
-              </>
-            )}
-          </section>
-        </div>
-
-        <section className="sheet p-5 sm:p-7">
-          <h2 className="text-2xl font-bold">Paano mag-apply</h2>
-          <ol className="mt-3 list-decimal space-y-2 pl-6 marker:font-extrabold">
-            {variant.steps.map((step) => (
-              <li key={step} className="pl-1">
-                {step}
-              </li>
-            ))}
-          </ol>
+      {conditional.length > 0 && (
+        <section className="paper-group" aria-labelledby="conditional">
+          <h2 id="conditional">Kung applicable sa&apos;yo</h2>
+          {renderItems(conditional)}
         </section>
+      )}
 
-        <section className="sheet p-5">
-          <h2 className="text-xl font-bold">I-double check muna</h2>
-          <ul className="mt-2 list-disc space-y-2 pl-5">
+      <section className="paper-group" aria-labelledby="steps">
+        <h2 id="steps">Paano mag-apply</h2>
+        <ol className="paper-steps">
+          {variant.steps.map((step) => (
+            <li key={step}>
+              <LinkedText>{step}</LinkedText>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="paper-group" aria-labelledby="confirm">
+        <h2 id="confirm">I-double check muna</h2>
+        <div className="paper-text">
+          <ul className="list-disc space-y-1.5 pl-5">
             {paper.variesByLgu && <li>Nag-iiba ang requirements at fees kada lungsod o barangay.</li>}
             {variant.check?.map((note) => (
-              <li key={note}>{note}</li>
+              <li key={note}>
+                <LinkedText>{note}</LinkedText>
+              </li>
             ))}
-            <li>Pwedeng magbago ang rules, kaya i-confirm sa {paper.agency} bago pumunta.</li>
+            <li>Pwedeng magbago ang rules, kaya i-confirm sa <KeepNames>{paper.agency}</KeepNames> bago pumunta.</li>
           </ul>
-          <h3 className="mt-4 font-bold">Sources</h3>
-          <ul className="mt-1">
+          <CallIssuer contact={contacts[paper.slug]} />
+          <h3 className="mt-6 text-lg font-bold">Sources</h3>
+          <ul>
             {paper.sources.map((s) => (
               <li key={s.url}>
-                <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-link inline-block py-1">
-                  {s.label}
+                <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-link inline-block py-1.5">
+                  <KeepNames>{s.label}</KeepNames>
                 </a>
               </li>
             ))}
           </ul>
-          <p className="mt-2 text-sm text-ink-soft">Huling na-check: {paper.lastChecked}</p>
-        </section>
-      </div>
-    </>
+          <p className="mt-1 text-ink-soft">Huling na-check: {paper.lastChecked}</p>
+        </div>
+      </section>
+
+      <section className="paper-group" aria-labelledby="reminder">
+        <h2 id="reminder">Reminder</h2>
+        <div className="paper-text">
+          {reminders.map((r) => (
+            <p key={r.id} className="mb-3 font-bold break-words">
+              <KeepNames>{r.title}</KeepNames>
+              <span className="block font-normal">{formatWhen(r.at)}</span>
+            </p>
+          ))}
+          {showForm ? (
+            <ReminderForm paper={paper} onClose={() => setShowForm(false)} />
+          ) : (
+            <>
+              {reminders.length === 0 && <p>May schedule ka na? Ipapaalala ni Cody habang bukas ang site.</p>}
+              <button type="button" className="btn mt-3" onClick={() => setShowForm(true)}>
+                Magdagdag ng reminder
+              </button>
+            </>
+          )}
+        </div>
+      </section>
+    </Envelope>
   );
 }

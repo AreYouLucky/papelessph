@@ -1,5 +1,6 @@
 // Regenerates docs/REQUIREMENTS.md from data/papers.ts. Run: npm run docs:requirements
 import { writeFileSync } from "node:fs";
+import { contacts } from "../data/contacts.ts";
 import { categories, papers } from "../data/papers.ts";
 
 const out: string[] = [
@@ -18,6 +19,11 @@ for (const c of categories) {
   out.push(`## ${c.name}`, "");
   for (const p of papers.filter((x) => x.category === c.id)) {
     out.push(`### ${p.name} (${p.agency})`, "", `- **Where:** ${p.where}`, `- **Last checked:** ${p.lastChecked}`);
+    const contact = contacts[p.slug];
+    if (contact) {
+      const how = "tel" in contact ? contact.phone : `[contact page](${contact.url})`;
+      out.push(`- **Contact:** ${contact.who}, ${how}${contact.note ? `. ${contact.note}` : ""}`);
+    }
     if (p.variesByLgu) out.push("- **Varies by city or barangay**");
     out.push(`- **Sources:** ${p.sources.map((s) => `[${s.label}](${s.url})`).join(", ")}`, "");
     for (const v of p.variants) {

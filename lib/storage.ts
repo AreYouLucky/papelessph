@@ -2,10 +2,14 @@
 
 import { useSyncExternalStore } from "react";
 
-export type Progress = Record<
-  string,
-  { variant: string; done: Record<string, string[]>; updatedAt: number }
->;
+export type PaperProgress = {
+  variant: string;
+  done: Record<string, string[]>;
+  updatedAt: number;
+  /** Set by the visitor once they have the paper. */
+  finished?: boolean;
+};
+export type Progress = Record<string, PaperProgress>;
 
 export type Reminder = {
   id: string;
@@ -98,6 +102,7 @@ export const progressStore = createStore<Progress>("progress", {}, (v) => {
       variant: entry.variant,
       done,
       updatedAt: typeof entry.updatedAt === "number" ? entry.updatedAt : 0,
+      finished: entry.finished === true || undefined,
     };
   }
   return clean;
@@ -129,11 +134,33 @@ export function saveProgress(slug: string, variant: string, items?: string[]) {
   progressStore.set({
     ...all,
     [slug]: {
+      ...all[slug],
       variant,
       done: items ? { ...previous, [variant]: items } : previous,
       updatedAt: Date.now(),
     },
   });
+}
+
+/** Puts papers on the Continue list. Papers already there keep their ticks. */
+export function addPapers(entries: { slug: string; variant: string }[]) {
+  const updatedAt = Date.now();
+  const added = Object.fromEntries(entries.map(({ slug, variant }) => [slug, { variant, done: {}, updatedAt }]));
+  progressStore.set({ ...added, ...progressStore.get() });
+}
+
+export function setPaperFinished(slug: string, finished: boolean) {
+  const all = progressStore.get();
+  if (all[slug]) progressStore.set({ ...all, [slug]: { ...all[slug], finished: finished || undefined, updatedAt: Date.now() } });
+}
+
+export function removePaper(slug: string) {
+  progressStore.set(Object.fromEntries(Object.entries(progressStore.get()).filter(([key]) => key !== slug)));
+}
+
+/** Undoes removePaper, unless the paper was started again in the meantime. */
+export function restorePaper(slug: string, entry: PaperProgress) {
+  progressStore.set({ [slug]: entry, ...progressStore.get() });
 }
 
 export function saveReminder(reminder: Reminder) {

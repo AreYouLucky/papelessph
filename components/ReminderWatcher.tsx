@@ -5,6 +5,7 @@ import { useEffect, useRef } from "react";
 import { formatWhen } from "@/lib/calendar";
 import { useNow } from "@/lib/clock";
 import { nicknameStore, remindersStore, updateReminder } from "@/lib/storage";
+import { KeepNames } from "./LinkedText";
 import { Mascot } from "./Mascot";
 
 const MINUTE = 60_000;
@@ -55,9 +56,9 @@ export function ReminderWatcher() {
       {current && (
         <>
           <Mascot pose="alert" className="mx-auto w-36" />
-          <p className="mt-2 font-bold">Psst{nickname ? `, ${nickname}` : ""}! Oras na:</p>
+          <p className="mt-2 font-bold">{`Psst${nickname ? `, ${nickname}` : ""}! Oras na:`}</p>
           <h2 id="due-title" className="mt-1 text-2xl font-extrabold break-words">
-            {current.title}
+            <KeepNames>{current.title}</KeepNames>
           </h2>
           <p className="mt-1 text-ink-soft">{formatWhen(current.at)}</p>
           {current.note && <p className="mt-2 break-words whitespace-pre-line">{current.note}</p>}
@@ -87,7 +88,7 @@ export function ReminderWatcher() {
               Buksan ang checklist
             </Link>
           )}
-          {due.length > 1 && <p className="mt-2 text-sm">May {due.length - 1} pang reminder pagkatapos nito.</p>}
+          {due.length > 1 && <p className="mt-2 text-sm">{`May ${due.length - 1} pang reminder pagkatapos nito.`}</p>}
         </>
       )}
     </dialog>

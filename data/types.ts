@@ -17,6 +17,8 @@ export type Requirement = {
   unverified?: boolean;
 };
 
+// Hints, steps, places and checks may hold links written as [text](url).
+
 export type Variant = {
   id: string;
   name: string;
@@ -27,6 +29,9 @@ export type Variant = {
   /** Details that could not be confirmed on an official source. */
   check?: string[];
 };
+
+/** How to reach the office that issues the paper: a phone number, or a page that lists them. */
+export type Contact = { who: string; note?: string } & ({ phone: string; tel: string } | { url: string });
 
 export type Source = { label: string; url: string };
 

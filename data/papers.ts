@@ -25,7 +25,7 @@ const psaSources = [
 ];
 
 const psaRequirements = (details: string): Requirement[] => [
-  { label: "CRS appointment slip", hint: "Mag-book online bago pumunta sa PSA CRS outlet." },
+  { label: "CRS appointment slip", hint: "Libreng mag-book sa [appointment.psa.gov.ph](https://appointment.psa.gov.ph/) bago pumunta." },
   { label: "Accomplished application form", hint: details },
   { label: "Valid ID", hint: "Original, hindi expired." },
   { label: "Authorization letter o SPA", when: "Kung representative ang kukuha" },
@@ -36,7 +36,7 @@ const psaRequirements = (details: string): Requirement[] => [
 ];
 
 const psaSteps = [
-  "Mag-book ng appointment sa PSA CRS outlet.",
+  "Mag-book ng appointment sa [appointment.psa.gov.ph](https://appointment.psa.gov.ph/).",
   "Pumunta sa schedule mo at i-submit ang form at ID.",
   "Magbayad sa cashier at itago ang resibo.",
   "Hintayin at i-check ang dokumento bago umalis.",
@@ -58,7 +58,7 @@ const psa = (
   category: "civil",
   blurb,
   keywords,
-  where: "PSA Civil Registry System (CRS) outlet, o online delivery",
+  where: "PSA Civil Registry System (CRS) outlet, o online delivery sa [psahelpline.ph](https://psahelpline.ph/)",
   variants: [
     {
       id: "walk-in",
@@ -82,7 +82,7 @@ export const papers: Paper[] = [
     "birth-certificate",
     "Birth Certificate",
     "🍼",
-    "Ang pinaka-unang papel na hihingin sa'yo ng lahat.",
+    "Patunay ng kapanganakan. Madalas na unang hinihingi.",
     "Ihanda ang buong pangalan, birthday, birthplace at pangalan ng magulang.",
     "₱155 per copy",
     ["psa", "nso", "live birth"],
@@ -91,7 +91,7 @@ export const papers: Paper[] = [
     "marriage-certificate",
     "Marriage Certificate",
     "💍",
-    "Proof na kasal, pang-change name o benefits.",
+    "Patunay ng kasal, para sa change of name at benefits.",
     "Ihanda ang pangalan ng mag-asawa, petsa at lugar ng kasal.",
     "₱155 per copy",
     ["psa", "kasal"],
@@ -100,7 +100,7 @@ export const papers: Paper[] = [
     "cenomar",
     "CENOMAR",
     "💌",
-    "Certificate of No Marriage Record: proof na single ka.",
+    "Certificate of No Marriage Record. Patunay na single ka.",
     "Ihanda ang buong pangalan, birthday, birthplace at pangalan ng magulang.",
     "₱210 per copy",
     ["psa", "single", "no marriage"],
@@ -109,7 +109,7 @@ export const papers: Paper[] = [
     "death-certificate",
     "Death Certificate",
     "🕊️",
-    "Para sa claims, benefits at pag-aayos ng naiwan.",
+    "Para sa claims, benefits at mga naiwan ng pumanaw.",
     "Ihanda ang buong pangalan, petsa at lugar ng pagpanaw.",
     "₱155 per copy",
     ["psa", "patay"],
@@ -121,7 +121,7 @@ export const papers: Paper[] = [
     emoji: "🪪",
     agency: "PSA / PhilSys",
     category: "ids",
-    blurb: "Isang ID na tanggap sa maraming transaction.",
+    blurb: "Government ID na tanggap sa maraming transaction.",
     keywords: ["philsys", "philid", "ephilid"],
     where: "PhilSys registration center na malapit sa'yo",
     variants: [
@@ -145,7 +145,7 @@ export const papers: Paper[] = [
           },
         ],
         steps: [
-          "I-check ang listahan ng accepted documents sa PhilSys site.",
+          "I-check ang listahan ng [accepted documents](https://www.philsys.gov.ph/supporting-documents/) sa PhilSys site.",
           "Pumunta sa registration center dala ang originals.",
           "I-check nang mabuti ang encoded details mo.",
           "Magpa-capture ng biometrics at itago ang transaction slip.",
@@ -170,7 +170,7 @@ export const papers: Paper[] = [
     emoji: "✈️",
     agency: "DFA",
     category: "ids",
-    blurb: "Para sa travel goals mo, at malakas din na valid ID.",
+    blurb: "Para sa biyahe abroad. Tanggap din bilang valid ID.",
     keywords: ["travel", "dfa", "epassport"],
     where: "DFA consular office na pinili mo sa appointment",
     variants: [
@@ -178,7 +178,7 @@ export const papers: Paper[] = [
         id: "new-adult",
         name: "New (adult)",
         requirements: [
-          { label: "Confirmed online appointment", hint: "Sa passport.gov.ph lang mag-book." },
+          { label: "Confirmed online appointment", hint: "Sa [passport.gov.ph](https://www.passport.gov.ph/) lang mag-book." },
           { label: "Accomplished application form" },
           { label: "PSA birth certificate", hint: "Original at photocopy." },
           { label: "Valid government ID", hint: "Original at isang photocopy. I-check ang DFA list ng accepted IDs." },
@@ -198,7 +198,7 @@ export const papers: Paper[] = [
           },
         ],
         steps: [
-          "Mag-book at magbayad sa passport.gov.ph.",
+          "Mag-book at magbayad sa [passport.gov.ph](https://www.passport.gov.ph/).",
           "I-print ang application form at confirmation.",
           "Pumunta nang personal sa schedule mo dala ang originals at photocopies.",
           "Magpa-biometrics at i-check ang details bago mag-confirm.",
@@ -212,7 +212,7 @@ export const papers: Paper[] = [
         id: "renewal-adult",
         name: "Renewal (adult)",
         requirements: [
-          { label: "Confirmed online appointment", hint: "Sa passport.gov.ph lang mag-book." },
+          { label: "Confirmed online appointment", hint: "Sa [passport.gov.ph](https://www.passport.gov.ph/) lang mag-book." },
           { label: "Accomplished application form" },
           { label: "Current ePassport", hint: "Kasama ang photocopy ng data page." },
           {
@@ -222,7 +222,7 @@ export const papers: Paper[] = [
           },
         ],
         steps: [
-          "Mag-book at magbayad sa passport.gov.ph.",
+          "Mag-book at magbayad sa [passport.gov.ph](https://www.passport.gov.ph/).",
           "Pumunta nang personal sa schedule mo dala ang lumang passport.",
           "Magpa-biometrics at i-check ang details.",
           "Kunin ang passport o hintayin ang delivery.",
@@ -238,7 +238,7 @@ export const papers: Paper[] = [
         id: "minor",
         name: "Minor (below 18)",
         requirements: [
-          { label: "Confirmed online appointment", hint: "Sa passport.gov.ph lang mag-book." },
+          { label: "Confirmed online appointment", hint: "Sa [passport.gov.ph](https://www.passport.gov.ph/) lang mag-book." },
           { label: "Accomplished application form", hint: "Pirmado ng magulang o guardian." },
           { label: "PSA birth certificate ng bata", hint: "Original at photocopy." },
           { label: "Passport o valid government ID ng magulang", hint: "Original at photocopy." },
@@ -255,7 +255,7 @@ export const papers: Paper[] = [
           { label: "Current passport ng bata", hint: "Kasama ang photocopy ng data page.", when: "Kung renewal" },
         ],
         steps: [
-          "Mag-book at magbayad sa passport.gov.ph.",
+          "Mag-book at magbayad sa [passport.gov.ph](https://www.passport.gov.ph/).",
           "Pumunta kasama ang bata sa schedule ninyo.",
           "I-submit ang requirements at magpa-biometrics.",
           "Kunin ang passport o hintayin ang delivery.",
@@ -289,7 +289,7 @@ export const papers: Paper[] = [
     category: "ids",
     blurb: "Mula student permit hanggang renewal.",
     keywords: ["student permit", "non-pro", "lto", "drive"],
-    where: "LTO licensing office o LTMS portal (portal.lto.gov.ph)",
+    where: "LTO licensing office o [LTMS portal](https://portal.lto.gov.ph/)",
     variants: [
       {
         id: "student-permit",
@@ -309,7 +309,7 @@ export const papers: Paper[] = [
           },
         ],
         steps: [
-          "Gumawa ng LTMS account sa portal.lto.gov.ph.",
+          "Gumawa ng LTMS account sa [portal.lto.gov.ph](https://portal.lto.gov.ph/).",
           "Tapusin ang driving course at medical exam.",
           "Pumunta sa LTO office para i-submit ang requirements.",
           "Magpa-biometrics, magbayad, at kunin ang permit.",
@@ -350,14 +350,14 @@ export const papers: Paper[] = [
           { label: "Medical certificate", hint: "Galing sa LTO-accredited clinic at ipinapadala electronically." },
           {
             label: "Comprehensive Driver's Education (CDE) certificate",
-            hint: "Libreng online course at exam sa LTMS portal.",
+            hint: "Libreng online course at exam sa [LTMS portal](https://portal.lto.gov.ph/).",
             when: "Kung kailangan sa renewal mo. May mga exempted, kaya i-check sa LTMS",
           },
         ],
         steps: [
-          "Mag-login sa LTMS portal at i-check kung kailangan mo ng CDE.",
+          "Mag-login sa [LTMS portal](https://portal.lto.gov.ph/) at i-check kung kailangan mo ng CDE.",
           "Magpa-medical sa accredited clinic.",
-          "Mag-renew online o sa LTO office.",
+          "Mag-renew sa [LTMS portal](https://portal.lto.gov.ph/) o sa LTO office.",
           "Magbayad at kunin ang bagong license.",
         ],
         fee: "₱585 license fee + ₱100 application fee",
@@ -380,7 +380,7 @@ export const papers: Paper[] = [
     emoji: "📮",
     agency: "PHLPost",
     category: "ids",
-    blurb: "Friendly first ID. Pwedeng birth certificate ang proof.",
+    blurb: "Pwedeng unang ID. Tanggap ang birth certificate bilang proof.",
     keywords: ["post office", "first id"],
     where: "Post office na may Postal ID capture station",
     variants: [
@@ -417,7 +417,7 @@ export const papers: Paper[] = [
     emoji: "🗳️",
     agency: "COMELEC",
     category: "ids",
-    blurb: "Proof na registered voter ka.",
+    blurb: "Patunay na registered voter ka.",
     keywords: ["voter's id", "comelec", "voters certificate"],
     where: "Office of the Election Officer kung saan ka registered",
     variants: [
@@ -459,15 +459,15 @@ export const papers: Paper[] = [
     emoji: "🔎",
     agency: "NBI",
     category: "clearances",
-    blurb: "Usual na hinihingi sa trabaho at abroad.",
+    blurb: "Karaniwang hinihingi sa trabaho at abroad.",
     keywords: ["work", "employment", "hit"],
-    where: "NBI clearance center na pinili mo online",
+    where: "NBI clearance center na pinili mo [online](https://clearance.nbi.gov.ph/)",
     variants: [
       {
         id: "apply",
         name: "Application",
         requirements: [
-          { label: "Online registration at appointment", hint: "Sa clearance.nbi.gov.ph lang." },
+          { label: "Online registration at appointment", hint: "Sa [clearance.nbi.gov.ph](https://clearance.nbi.gov.ph/) lang." },
           { label: "Dalawang valid government IDs", hint: "Originals, hindi photocopy at hindi expired." },
           { label: "Reference number at proof of payment" },
           {
@@ -477,14 +477,14 @@ export const papers: Paper[] = [
           },
         ],
         steps: [
-          "Mag-register at pumili ng branch at schedule sa clearance.nbi.gov.ph.",
+          "Mag-register at pumili ng branch at schedule sa [clearance.nbi.gov.ph](https://clearance.nbi.gov.ph/).",
           "Bayaran ang fee gamit ang reference number.",
           "Pumunta sa branch para sa biometrics at litrato.",
           "Kunin ang clearance. Kapag may \"hit\", bumalik sa ibinigay na petsa.",
         ],
         fee: "Mga ₱130 + service fee",
         time: "Same day kung walang hit",
-        check: ["Hindi na-confirm ang current fee sa NBI. Sundin ang amount sa portal."],
+        check: ["Hindi na-confirm ang current fee sa NBI. Sundin ang amount sa [portal](https://clearance.nbi.gov.ph/)."],
       },
     ],
     sources: [
@@ -499,15 +499,15 @@ export const papers: Paper[] = [
     emoji: "👮",
     agency: "PNP",
     category: "clearances",
-    blurb: "National Police Clearance para sa work at IDs.",
+    blurb: "National Police Clearance para sa trabaho at IDs.",
     keywords: ["npcs", "pnp"],
-    where: "Police station na pinili mo sa pnpclearance.ph",
+    where: "Police station na pinili mo sa [pnpclearance.ph](https://pnpclearance.ph/)",
     variants: [
       {
         id: "in-person",
         name: "In person",
         requirements: [
-          { label: "NPCS account at appointment", hint: "Sa pnpclearance.ph lang." },
+          { label: "NPCS account at appointment", hint: "Sa [pnpclearance.ph](https://pnpclearance.ph/) lang." },
           { label: "Isang valid government ID", hint: "Original. May stations na humihingi ng dalawa, kaya magdala ng extra." },
           { label: "Reference number at proof of payment" },
           {
@@ -517,7 +517,7 @@ export const papers: Paper[] = [
           },
         ],
         steps: [
-          "Mag-register sa pnpclearance.ph at kumpletuhin ang profile.",
+          "Mag-register sa [pnpclearance.ph](https://pnpclearance.ph/) at kumpletuhin ang profile.",
           "Pumili ng station at schedule, tapos magbayad online.",
           "Pumunta para sa litrato, pirma at fingerprints.",
           "Kunin ang clearance.",
@@ -534,7 +534,7 @@ export const papers: Paper[] = [
           { label: "Parehong NPCS account na ginamit mo dati" },
         ],
         steps: [
-          "Mag-login sa pnpclearance.ph gamit ang dating account.",
+          "Mag-login sa [pnpclearance.ph](https://pnpclearance.ph/) gamit ang dating account.",
           "Piliin ang non-appearance application.",
           "Magbayad at sundin ang instructions sa portal.",
         ],
@@ -551,7 +551,7 @@ export const papers: Paper[] = [
     emoji: "🏘️",
     agency: "Barangay",
     category: "clearances",
-    blurb: "Mabilis lang, sa barangay hall mo lang.",
+    blurb: "Kinukuha sa sarili mong barangay hall.",
     keywords: ["brgy", "clearance"],
     where: "Barangay hall kung saan ka nakatira",
     variesByLgu: true,
@@ -590,15 +590,15 @@ export const papers: Paper[] = [
     emoji: "🧾",
     agency: "BIR",
     category: "work",
-    blurb: "Tax number na pang-habambuhay. Isa lang dapat!",
+    blurb: "Permanent tax number. Isa lang dapat sa bawat tao.",
     keywords: ["tax", "bir", "1902", "1904"],
-    where: "BIR ORUS (orus.bir.gov.ph) o Revenue District Office",
+    where: "[BIR ORUS](https://orus.bir.gov.ph/) o Revenue District Office",
     variants: [
       {
         id: "employee",
         name: "Employee",
         requirements: [
-          { label: "BIR Form 1902", hint: "2 originals kung manual. Employer ang nag-a-apply para sa'yo sa ORUS." },
+          { label: "BIR Form 1902", hint: "2 originals kung manual. Employer ang nag-a-apply para sa'yo sa [ORUS](https://orus.bir.gov.ph/)." },
           {
             label: "Government ID na may pangalan, address at birthday",
             hint: "1 photocopy. PhilID, passport o driver's license.",
@@ -610,7 +610,7 @@ export const papers: Paper[] = [
         steps: [
           "Siguraduhing wala ka pang TIN. Bawal ang dalawa.",
           "Ibigay sa HR ang form at ID mo.",
-          "Employer ang magsusumite sa BIR ORUS.",
+          "Employer ang magsusumite sa [BIR ORUS](https://orus.bir.gov.ph/).",
           "Itago ang TIN na ibibigay sa'yo.",
         ],
         fee: "Libre",
@@ -632,7 +632,7 @@ export const papers: Paper[] = [
         ],
         steps: [
           "Siguraduhing wala ka pang TIN. Bawal ang dalawa.",
-          "Mag-apply sa ORUS o sa RDO na sakop ng address mo.",
+          "Mag-apply sa [ORUS](https://orus.bir.gov.ph/) o sa RDO na sakop ng address mo.",
           "I-submit ang form at ID.",
           "Itago ang TIN na ibibigay sa'yo.",
         ],
@@ -654,9 +654,9 @@ export const papers: Paper[] = [
     emoji: "🛡️",
     agency: "SSS",
     category: "work",
-    blurb: "Social security para sa work, loans at benefits.",
+    blurb: "Social security para sa trabaho, loans at benefits.",
     keywords: ["social security", "e-1", "umid"],
-    where: "Online sa sss.gov.ph o SSS branch",
+    where: "Online sa [sss.gov.ph](https://www.sss.gov.ph/) o SSS branch",
     variants: [
       {
         id: "new",
@@ -676,7 +676,7 @@ export const papers: Paper[] = [
           },
         ],
         steps: [
-          "Mag-apply ng SS number online sa SSS website.",
+          "Mag-apply ng SS number online sa [sss.gov.ph](https://www.sss.gov.ph/).",
           "I-upload ang birth certificate (JPEG o PDF, hanggang 3 MB).",
           "I-save ang SS number slip at E-1 form.",
           "Hintayin ang approval para maging permanent ang status.",
@@ -731,7 +731,7 @@ export const papers: Paper[] = [
           },
         ],
         steps: [
-          "I-download o kunin ang PMRF at fill-upan.",
+          "I-download ang PMRF sa [PhilHealth site](https://www.philhealth.gov.ph/downloads/) o kunin sa LHIO, at fill-upan.",
           "Pumunta sa LHIO at kumuha ng queue number.",
           "I-submit ang form at documents.",
           "Kunin ang MDR at PhilHealth ID.",
@@ -754,19 +754,19 @@ export const papers: Paper[] = [
     emoji: "🏡",
     agency: "Pag-IBIG Fund",
     category: "work",
-    blurb: "Savings at housing loan. MID muna, tapos loyalty card.",
+    blurb: "Savings at housing loan. MID number muna bago ang loyalty card.",
     keywords: ["pagibig", "mid", "hdmf", "loyalty card", "housing"],
-    where: "Virtual Pag-IBIG o Pag-IBIG branch",
+    where: "[Virtual Pag-IBIG](https://www.pagibigfundservices.com/virtualpagibig/) o Pag-IBIG branch",
     variants: [
       {
         id: "mid",
         name: "MID number",
         requirements: [
-          { label: "Member's Data Form (MDF)", hint: "Pwedeng online o sa branch.", unverified: true },
+          { label: "Member's Data Form (MDF)", hint: "Pwedeng [online](https://www.pagibigfundservices.com/virtualpagibig/) o sa branch.", unverified: true },
           { label: "Valid ID", hint: "Original at photocopy kung sa branch.", unverified: true },
         ],
         steps: [
-          "Mag-register online at i-save ang Registration Tracking Number (RTN).",
+          "Mag-register sa [Virtual Pag-IBIG](https://www.pagibigfundservices.com/virtualpagibig/) at i-save ang Registration Tracking Number (RTN).",
           "Bumalik matapos ang 2–3 working days para i-check ang permanent MID.",
           "Itago ang 12-digit MID number mo.",
         ],
@@ -783,7 +783,7 @@ export const papers: Paper[] = [
           { label: "Valid ID", hint: "Original at photocopy.", unverified: true },
         ],
         steps: [
-          "Tawagan ang branch kung nag-i-issue sila ng card.",
+          "Tawagan ang [Pag-IBIG hotline](tel:+63287244244) o branch mo kung nag-i-issue sila ng card.",
           "I-submit ang form at ID, tapos magbayad.",
           "Magpa-biometrics at kunin ang card.",
         ],
@@ -804,7 +804,7 @@ export const papers: Paper[] = [
     emoji: "🎓",
     agency: "Barangay",
     category: "work",
-    blurb: "Kunin mo muna 'to! Nililibre nito ang ibang papers.",
+    blurb: "Kunin muna ito. Pwedeng maging libre ang ibang papel.",
     keywords: ["ra 11261", "fresh grad", "free", "ftj"],
     where: "Barangay hall kung saan ka nakatira",
     variants: [
@@ -847,7 +847,7 @@ export const papers: Paper[] = [
     emoji: "📜",
     agency: "City / Municipal Treasurer",
     category: "local",
-    blurb: "Community Tax Certificate, pang-notaryo at iba pa.",
+    blurb: "Community Tax Certificate para sa notaryo at iba pang transaction.",
     keywords: ["ctc", "community tax certificate"],
     where: "City o Municipal Treasurer's Office",
     variesByLgu: true,
@@ -923,7 +923,7 @@ export const papers: Paper[] = [
     emoji: "📍",
     agency: "Barangay",
     category: "local",
-    blurb: "Proof of address kapag walang bill sa pangalan mo.",
+    blurb: "Proof of address kung walang bill sa pangalan mo.",
     keywords: ["proof of address", "residence"],
     where: "Barangay hall kung saan ka nakatira",
     variesByLgu: true,
@@ -955,7 +955,7 @@ export const papers: Paper[] = [
     emoji: "👵",
     agency: "OSCA",
     category: "special",
-    blurb: "Para sa discounts at benefits nina lolo at lola.",
+    blurb: "Para sa discounts at benefits ng senior citizens.",
     keywords: ["osca", "lolo", "lola", "60"],
     where: "Office for Senior Citizens Affairs (OSCA) sa city o municipal hall",
     variesByLgu: true,
@@ -1160,8 +1160,8 @@ export const papers: Paper[] = [
           },
         ],
         steps: [
-          "I-check ang exam announcement at filing period sa csc.gov.ph.",
-          "Alamin kung eServe o OCSEAS ang gamit ng region mo.",
+          "I-check ang exam announcement at filing period sa [csc.gov.ph](https://www.csc.gov.ph/).",
+          "Alamin sa [listahan ng CSC](https://www.csc.gov.ph/examination-advisories/examination-announcement-no-07-s-2026-modes-of-filing-application-for-the-14-march-2027-cse-ppt) kung eServe o OCSEAS ang gamit ng region mo.",
           "Mag-file ng application at magbayad. Mauubos ang slots, kaya agahan.",
           "I-check ang school assignment bago ang exam.",
           "Sa exam day, magdala ng valid ID at black ballpen.",
@@ -1177,7 +1177,7 @@ export const papers: Paper[] = [
         id: "claim",
         name: "Claim eligibility",
         requirements: [
-          { label: "Pumasa sa Career Service Exam", hint: "I-check ang results sa CSC website." },
+          { label: "Pumasa sa Career Service Exam", hint: "I-check ang results sa [CSC website](https://www.csc.gov.ph/)." },
           { label: "Original valid ID", hint: "Mas mabuti kung pareho sa ginamit mo noong nag-file." },
           { label: "Personal na pagkuha", hint: "Hindi puwede ang representative." },
           {
@@ -1212,7 +1212,7 @@ export const papers: Paper[] = [
           },
         ],
         steps: [
-          "I-download ang tamang form sa CSC website.",
+          "I-download ang tamang form sa [CSC website](https://csc.gov.ph/special-eligibilities/honor-graduate-eligibility).",
           "I-submit ang requirements sa CSC office na may sakop sa school mo.",
           "Hintayin ang evaluation.",
           "Personal na kunin ang Certificate of Eligibility.",
@@ -1253,13 +1253,13 @@ export const papers: Paper[] = [
     category: "exams",
     blurb: "LET, nursing, engineering, CPA at iba pang board exams.",
     keywords: ["let", "teacher", "nurse", "nle", "engineer", "cpa", "criminology", "licensure", "leris", "board exam"],
-    where: "Online sa online.prc.gov.ph, tapos sa PRC Regional Office",
+    where: "Online sa [online.prc.gov.ph](https://online.prc.gov.ph/), tapos sa PRC Regional Office",
     variants: [
       {
         id: "first-timer",
         name: "First-timer",
         requirements: [
-          { label: "System-generated application form", hint: "Galing sa LERIS account mo sa online.prc.gov.ph." },
+          { label: "System-generated application form", hint: "Galing sa LERIS account mo sa [online.prc.gov.ph](https://online.prc.gov.ph/)." },
           {
             label: "Transcript of records (TOR)",
             hint: "Original at photocopy. May scanned photo, graduation date, at remarks na \"For PRC Purposes Only\" o \"For Board Examination Purposes\".",
@@ -1273,27 +1273,27 @@ export const papers: Paper[] = [
           },
           {
             label: "Ibang documents para sa profession mo",
-            hint: "Hal. diploma, ID photos o certificates. Nasa PRC List of Requirements.",
+            hint: "Hal. diploma, ID photos o certificates. Nasa [PRC List of Requirements](https://www.prc.gov.ph/list-of-requirements).",
             when: "Kung nakalista sa board ng profession mo",
           },
           { label: "CHED Certificate of Equivalency", when: "Kung sa abroad ka nag-graduate" },
         ],
         steps: [
           "I-check ang exam schedule, deadline at listahan ng requirements ng profession mo.",
-          "Gumawa ng LERIS account, i-upload ang documents at magbayad online.",
+          "Gumawa ng [LERIS account](https://online.prc.gov.ph/), i-upload ang documents at magbayad online.",
           "Dalhin ang form at requirements sa PRC sa araw ng appointment.",
           "Kunin ang Notice of Admission (NOA) at itago ito.",
           "I-check ang room assignment bago ang exam.",
         ],
         fee: "₱900 baccalaureate, ₱600 non-baccalaureate",
         time: "Mga 30 minuto sa PRC, hindi kasama ang pila",
-        check: ["Nag-iiba ang requirements kada profession, kaya buksan ang PRC List of Requirements."],
+        check: ["Nag-iiba ang requirements kada profession, kaya buksan ang [PRC List of Requirements](https://www.prc.gov.ph/list-of-requirements)."],
       },
       {
         id: "repeater",
         name: "Repeater",
         requirements: [
-          { label: "System-generated application form", hint: "Bagong application sa online.prc.gov.ph." },
+          { label: "System-generated application form", hint: "Bagong application sa [online.prc.gov.ph](https://online.prc.gov.ph/)." },
           { label: "Notice of Admission o proof ng huling exam" },
           { label: "PSA marriage certificate", when: "Kung married female" },
           { label: "Valid NBI clearance", when: "Kung hinihingi ng board ng profession mo" },
@@ -1307,13 +1307,13 @@ export const papers: Paper[] = [
         ],
         steps: [
           "I-check ang rules para sa repeaters ng profession mo.",
-          "Mag-apply at magbayad sa online.prc.gov.ph.",
+          "Mag-apply at magbayad sa [online.prc.gov.ph](https://online.prc.gov.ph/).",
           "I-submit ang documents kung hinihingi.",
           "Kunin ang Notice of Admission (NOA).",
         ],
         fee: "₱900 baccalaureate, ₱600 non-baccalaureate, ₱450 conditioned o removal",
         time: "Mga 30 minuto sa PRC, hindi kasama ang pila",
-        check: ["Nag-iiba ang requirements kada profession, kaya buksan ang PRC List of Requirements."],
+        check: ["Nag-iiba ang requirements kada profession, kaya buksan ang [PRC List of Requirements](https://www.prc.gov.ph/list-of-requirements)."],
       },
     ],
     sources: [
@@ -1332,15 +1332,15 @@ export const papers: Paper[] = [
     emoji: "🏅",
     agency: "PRC",
     category: "exams",
-    blurb: "Pumasa ka na? Congrats! ID, renewal at board rating.",
+    blurb: "Para sa mga pumasa: ID, renewal at board rating.",
     keywords: ["pic", "license", "renewal", "cpd", "initial registration", "board rating", "professional id"],
-    where: "Online sa online.prc.gov.ph, tapos sa PRC Regional Office",
+    where: "Online sa [online.prc.gov.ph](https://online.prc.gov.ph/), tapos sa PRC Regional Office",
     variants: [
       {
         id: "new",
         name: "New professional",
         requirements: [
-          { label: "Screenshot ng system-generated registration form", hint: "Galing sa online.prc.gov.ph." },
+          { label: "Screenshot ng system-generated registration form", hint: "Galing sa [online.prc.gov.ph](https://online.prc.gov.ph/)." },
           { label: "Valid government ID" },
           {
             label: "Surety bond",
@@ -1353,7 +1353,7 @@ export const papers: Paper[] = [
           },
         ],
         steps: [
-          "Mag-login sa LERIS, piliin ang Initial Registration at magbayad.",
+          "Mag-login sa [LERIS](https://online.prc.gov.ph/), piliin ang Initial Registration at magbayad.",
           "Pumunta sa PRC sa appointment mo dala ang requirements.",
           "Pumirma at maglagay ng thumbmark.",
           "Kunin ang PRC ID at Certificate of Registration.",
@@ -1367,7 +1367,7 @@ export const papers: Paper[] = [
         name: "Renewal",
         requirements: [
           { label: "PRC ID na expired o mag-e-expire sa loob ng 1 taon" },
-          { label: "System-generated renewal form", hint: "Galing sa online.prc.gov.ph." },
+          { label: "System-generated renewal form", hint: "Galing sa [online.prc.gov.ph](https://online.prc.gov.ph/)." },
           {
             label: "CPD certificates",
             hint: "Kung kulang ang units, pumirma ng CPD undertaking. Kung OFW, puwedeng proof of overseas work ang kapalit.",
@@ -1380,7 +1380,7 @@ export const papers: Paper[] = [
           { label: "Special Power of Attorney at ID ng representative", when: "Kung representative ang magre-renew" },
         ],
         steps: [
-          "Mag-login sa LERIS at piliin ang Renewal.",
+          "Mag-login sa [LERIS](https://online.prc.gov.ph/) at piliin ang Renewal.",
           "Pumili ng pickup o delivery, tapos magbayad.",
           "I-submit ang requirements sa PRC kung pickup.",
           "Kunin o hintayin ang bagong ID.",
@@ -1393,12 +1393,12 @@ export const papers: Paper[] = [
         id: "rating",
         name: "Passing / rating certificate",
         requirements: [
-          { label: "System-generated action sheet", hint: "Galing sa online.prc.gov.ph." },
+          { label: "System-generated action sheet", hint: "Galing sa [online.prc.gov.ph](https://online.prc.gov.ph/)." },
           { label: "Valid PRC ID", hint: "Puwede ang electronic PRC ID." },
           { label: "Authorization at ID ng representative", when: "Kung representative ang kukuha" },
         ],
         steps: [
-          "Mag-login sa online.prc.gov.ph at piliin ang certification.",
+          "Mag-login sa [online.prc.gov.ph](https://online.prc.gov.ph/) at piliin ang certification.",
           "Magbayad at i-save ang action sheet.",
           "Kunin ang certificate sa PRC office na pinili mo.",
         ],
@@ -1424,7 +1424,7 @@ export const papers: Paper[] = [
     category: "exams",
     blurb: "PNP Entrance Exam para sa gustong maging pulis.",
     keywords: ["pnp", "pnpe", "police", "pulis", "entrance"],
-    where: "napolcom.gov.ph para mag-register, tapos sa NAPOLCOM Regional Office",
+    where: "[napolcom-noss.org](https://napolcom-noss.org/) para mag-register, tapos sa NAPOLCOM Regional Office",
     variants: [
       {
         id: "entrance",
@@ -1443,7 +1443,7 @@ export const papers: Paper[] = [
         ],
         steps: [
           "Bantayan ang registration dates. Ilang araw lang itong bukas.",
-          "Mag-register sa online scheduling system ng napolcom.gov.ph.",
+          "Mag-register sa [napolcom-noss.org](https://napolcom-noss.org/), ang online scheduling system ng NAPOLCOM.",
           "Pumunta sa regional office sa schedule mo dala ang requirements.",
           "Magbayad at kunin ang Notice of Admission.",
         ],
@@ -1471,7 +1471,7 @@ export const papers: Paper[] = [
     emoji: "🛠️",
     agency: "TESDA",
     category: "exams",
-    blurb: "National Certificate para sa skills mo.",
+    blurb: "National Certificate na patunay ng skills mo.",
     keywords: ["nc ii", "nc2", "national certificate", "coc", "skills", "vocational"],
     where: "TESDA-accredited assessment center",
     variants: [
@@ -1479,7 +1479,7 @@ export const papers: Paper[] = [
         id: "assessment",
         name: "Assessment",
         requirements: [
-          { label: "Accomplished application form", hint: "Makukuha sa assessment center o TESDA website." },
+          { label: "Accomplished application form", hint: "Makukuha sa assessment center o [TESDA website](https://www.tesda.gov.ph/)." },
           { label: "Self-Assessment Guide", hint: "Para sa qualification na kukunin mo." },
           { label: "Passport-size photos", hint: "White background, may collar. Itanong kung ilan at kung kailangan ng name tag." },
           { label: "PSA birth certificate", hint: "Photocopy.", when: "Kung hinihingi ng assessment center" },
@@ -1515,9 +1515,9 @@ export const papers: Paper[] = [
     emoji: "⚖️",
     agency: "Supreme Court",
     category: "exams",
-    blurb: "Para sa future attorneys. Kaya mo 'yan!",
+    blurb: "Exam para maging abogado.",
     keywords: ["lawyer", "attorney", "abogado", "law", "barista"],
-    where: "Online sa BARISTA, tapos hard copies sa Office of the Bar Confidant",
+    where: "Online sa [BARISTA](https://portal.judiciary.gov.ph/), tapos hard copies sa Office of the Bar Confidant",
     variants: [
       {
         id: "apply",
@@ -1543,8 +1543,8 @@ export const papers: Paper[] = [
           },
         ],
         steps: [
-          "Gumawa ng Philippine Judiciary Platform account gamit ang personal email.",
-          "Sagutan ang form at i-upload ang documents sa BARISTA.",
+          "Gumawa ng [Philippine Judiciary Platform account](https://portal.judiciary.gov.ph/) gamit ang personal email.",
+          "Sagutan ang form at i-upload ang documents sa [BARISTA](https://portal.judiciary.gov.ph/).",
           "Bayaran ang fee sa BARISTA lang.",
           "I-print, pirmahan at ipa-notaryo ang application form.",
           "I-submit ang hard copies sa loob ng 10 calendar days mula sa email notification.",
@@ -1573,9 +1573,9 @@ export const papers: Paper[] = [
     emoji: "🏪",
     agency: "DTI",
     category: "business",
-    blurb: "Unang hakbang ng negosyo mo bilang sole proprietor.",
+    blurb: "Business name registration para sa sole proprietor.",
     keywords: ["negosyo", "sole proprietorship", "bnrs", "permit"],
-    where: "Online sa bnrs.dti.gov.ph o DTI Negosyo Center",
+    where: "Online sa [bnrs.dti.gov.ph](https://bnrs.dti.gov.ph/) o DTI Negosyo Center",
     variants: [
       {
         id: "new",
@@ -1589,7 +1589,7 @@ export const papers: Paper[] = [
           { label: "Alien Certificate of Registration at certificate of authority", when: "Kung foreign national" },
         ],
         steps: [
-          "I-check kung available ang name sa bnrs.dti.gov.ph.",
+          "I-check kung available ang name sa [bnrs.dti.gov.ph](https://bnrs.dti.gov.ph/).",
           "Fill-upan ang registration at piliin ang scope.",
           "Magbayad online at i-save ang reference code.",
           "I-download ang certificate sa Transaction Inquiry.",

@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T05:57:07.691Z",
+  "title": "Design System: PapelessPH",
+  "extensions": {
+    "colorMeta": {
+      "print-blue": {
+        "role": "primary",
+        "displayName": "Print Blue",
+        "canonical": "#1558ab",
+        "tonalRamp": [
+          "hsl(213 55% 15%)",
+          "hsl(213 78% 27%)",
+          "hsl(213 78% 38%)",
+          "hsl(213 78% 50%)",
+          "hsl(213 78% 61%)",
+          "hsl(213 78% 73%)",
+          "hsl(213 78% 84%)",
+          "hsl(213 55% 95%)"
+        ]
+      },
+      "note-yellow": {
+        "role": "tertiary",
+        "displayName": "Note Yellow",
+        "canonical": "#ffe28a",
+        "tonalRamp": [
+          "hsl(45 70% 15%)",
+          "hsl(45 100% 27%)",
+          "hsl(45 100% 38%)",
+          "hsl(45 100% 50%)",
+          "hsl(45 100% 61%)",
+          "hsl(45 100% 73%)",
+          "hsl(45 100% 84%)",
+          "hsl(45 70% 95%)"
+        ]
+      },
+      "coral-tab": {
+        "role": "tertiary",
+        "displayName": "Coral Tab",
+        "canonical": "#ffb8a6",
+        "tonalRamp": [
+          "hsl(12 70% 15%)",
+          "hsl(12 100% 27%)",
+          "hsl(12 100% 38%)",
+          "hsl(12 100% 50%)",
+          "hsl(12 100% 61%)",
+          "hsl(12 100% 73%)",
+          "hsl(12 100% 84%)",
+          "hsl(12 70% 95%)"
+        ]
+      },
+      "document-white": {
+        "role": "neutral",
+        "displayName": "Document White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "hsl(0 0% 15%)",
+          "hsl(0 0% 27%)",
+          "hsl(0 0% 38%)",
+          "hsl(0 0% 50%)",
+          "hsl(0 0% 61%)",
+          "hsl(0 0% 73%)",
+          "hsl(0 0% 84%)",
+          "hsl(0 0% 95%)"
+        ]
+      },
+      "film": {
+        "role": "neutral",
+        "displayName": "Film",
+        "canonical": "#dcebfa",
+        "tonalRamp": [
+          "hsl(210 53% 15%)",
+          "hsl(210 75% 27%)",
+          "hsl(210 75% 38%)",
+          "hsl(210 75% 50%)",
+          "hsl(210 75% 61%)",
+          "hsl(210 75% 73%)",
+          "hsl(210 75% 84%)",
+          "hsl(210 53% 95%)"
+        ]
+      },
+      "film-soft": {
+        "role": "neutral",
+        "displayName": "Film Soft",
+        "canonical": "#e8f2fc",
+        "tonalRamp": [
+          "hsl(210 54% 15%)",
+          "hsl(210 77% 27%)",
+          "hsl(210 77% 38%)",
+          "hsl(210 77% 50%)",
+          "hsl(210 77% 61%)",
+          "hsl(210 77% 73%)",
+          "hsl(210 77% 84%)",
+          "hsl(210 54% 95%)"
+        ]
+      },
+      "film-deep": {
+        "role": "neutral",
+        "displayName": "Film Deep",
+        "canonical": "#9cc7f2",
+        "tonalRamp": [
+          "hsl(210 54% 15%)",
+          "hsl(210 77% 27%)",
+          "hsl(210 77% 38%)",
+          "hsl(210 77% 50%)",
+          "hsl(210 77% 61%)",
+          "hsl(210 77% 73%)",
+          "hsl(210 77% 84%)",
+          "hsl(210 54% 95%)"
+        ]
+      },
+      "rule-line": {
+        "role": "neutral",
+        "displayName": "Rule Line",
+        "canonical": "#bdd3ea",
+        "tonalRamp": [
+          "hsl(211 36% 15%)",
+          "hsl(211 52% 27%)",
+          "hsl(211 52% 38%)",
+          "hsl(211 52% 50%)",
+          "hsl(211 52% 61%)",
+          "hsl(211 52% 73%)",
+          "hsl(211 52% 84%)",
+          "hsl(211 36% 95%)"
+        ]
+      },
+      "navy-ink": {
+        "role": "neutral",
+        "displayName": "Navy Ink",
+        "canonical": "#12355e",
+        "tonalRamp": [
+          "hsl(212 48% 15%)",
+          "hsl(212 68% 27%)",
+          "hsl(212 68% 38%)",
+          "hsl(212 68% 50%)",
+          "hsl(212 68% 61%)",
+          "hsl(212 68% 73%)",
+          "hsl(212 68% 84%)",
+          "hsl(212 48% 95%)"
+        ]
+      },
+      "navy-soft": {
+        "role": "neutral",
+        "displayName": "Navy Soft",
+        "canonical": "#46617e",
+        "tonalRamp": [
+          "hsl(211 20% 15%)",
+          "hsl(211 29% 27%)",
+          "hsl(211 29% 38%)",
+          "hsl(211 29% 50%)",
+          "hsl(211 29% 61%)",
+          "hsl(211 29% 73%)",
+          "hsl(211 29% 84%)",
+          "hsl(211 20% 95%)"
+        ]
+      },
+      "error-berry": {
+        "role": "neutral",
+        "displayName": "Error Berry",
+        "canonical": "#b3261e",
+        "tonalRamp": [
+          "hsl(3 50% 15%)",
+          "hsl(3 71% 27%)",
+          "hsl(3 71% 38%)",
+          "hsl(3 71% 50%)",
+          "hsl(3 71% 61%)",
+          "hsl(3 71% 73%)",
+          "hsl(3 71% 84%)",
+          "hsl(3 50% 95%)"
+        ]
+      },
+      "paper-rule": {
+        "role": "neutral",
+        "displayName": "Paper Rule",
+        "canonical": "#c3d9ef",
+        "tonalRamp": [
+          "hsl(210 58% 15%)",
+          "hsl(210 58% 27%)",
+          "hsl(210 58% 38%)",
+          "hsl(210 58% 50%)",
+          "hsl(210 58% 61%)",
+          "hsl(210 58% 73%)",
+          "hsl(210 58% 84%)",
+          "hsl(210 58% 95%)"
+        ]
+      },
+      "margin-red": {
+        "role": "tertiary",
+        "displayName": "Margin Red",
+        "canonical": "#f0988a",
+        "tonalRamp": [
+          "hsl(8 77% 15%)",
+          "hsl(8 77% 27%)",
+          "hsl(8 77% 38%)",
+          "hsl(8 77% 50%)",
+          "hsl(8 77% 61%)",
+          "hsl(8 77% 73%)",
+          "hsl(8 77% 84%)",
+          "hsl(8 77% 95%)"
+        ]
+      },
+      "go-green": {
+        "role": "secondary",
+        "displayName": "Go Green",
+        "canonical": "#1f6b4c",
+        "tonalRamp": [
+          "hsl(156 55% 15%)",
+          "hsl(156 55% 27%)",
+          "hsl(156 55% 38%)",
+          "hsl(156 55% 50%)",
+          "hsl(156 55% 61%)",
+          "hsl(156 55% 73%)",
+          "hsl(156 55% 84%)",
+          "hsl(156 55% 95%)"
+        ]
+      },
+      "envelope-blue": {
+        "role": "primary",
+        "displayName": "Envelope Blue",
+        "canonical": "#6fa9ec",
+        "tonalRamp": [
+          "hsl(212 77% 15%)",
+          "hsl(212 77% 27%)",
+          "hsl(212 77% 38%)",
+          "hsl(212 77% 50%)",
+          "hsl(212 77% 61%)",
+          "hsl(212 77% 73%)",
+          "hsl(212 77% 84%)",
+          "hsl(212 77% 95%)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The welcome question and greeting."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Headings on inner pages."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Explanations and requirements."
+      },
+      "name": {
+        "displayName": "Name",
+        "purpose": "The nickname the visitor typed."
+      }
+    },
+    "shadows": [
+      {
+        "name": "envelope",
+        "value": "0 1rem 2.2rem rgb(9 45 92 / 0.22)",
+        "purpose": "The envelope lying on the paper."
+      },
+      {
+        "name": "label",
+        "value": "0 0.4rem 1.1rem rgb(9 45 92 / 0.22)",
+        "purpose": "The label on the envelope."
+      }
+    ],
+    "motion": [
+      {
+        "name": "cody-rise",
+        "value": "700ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Cody rises on load."
+      },
+      {
+        "name": "cody-drop",
+        "value": "260ms cubic-bezier(0.5, 0, 0.75, 0)",
+        "purpose": "Cody drops in on submit."
+      },
+      {
+        "name": "flap-fold",
+        "value": "380ms cubic-bezier(0.3, 0, 0.2, 1) 200ms",
+        "purpose": "The flap folds over."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "envelope-wide",
+        "value": "40rem"
+      },
+      {
+        "name": "margin-line",
+        "value": "60rem"
+      },
+      {
+        "name": "short-screen",
+        "value": "max-height 43rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action on a page.",
+      "html": "<button class=\"ds-btn\">Tara, simulan natin</button>",
+      "css": ".ds-btn{display:inline-flex;min-height:3rem;align-items:center;padding:.5rem 1.25rem;border-radius:.5rem;font-size:1.125rem;font-weight:700;cursor:pointer;transition:background-color 160ms ease-out;font-family:Gabarito,system-ui,sans-serif;border:2px solid transparent;background:#1f6b4c;color:#fff}.ds-btn:hover{background:#27805b}.ds-btn:active{background:#17543b}.ds-btn:focus-visible{outline:3px solid #1558ab;outline-offset:3px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Supporting actions.",
+      "html": "<button class=\"ds-btn2\">Magdagdag ng reminder</button>",
+      "css": ".ds-btn2{display:inline-flex;min-height:3rem;align-items:center;padding:.5rem 1.25rem;border-radius:.5rem;font-size:1.125rem;font-weight:700;cursor:pointer;transition:background-color 160ms ease-out;font-family:Gabarito,system-ui,sans-serif;border:2px solid #12355e;background:#fff;color:#12355e}.ds-btn2:hover{background:#e8f2fc}.ds-btn2:active{background:#dcebfa}.ds-btn2:focus-visible{outline:3px solid #1558ab;outline-offset:3px}"
+    },
+    {
+      "name": "Name line",
+      "kind": "input",
+      "refersTo": "name-line",
+      "description": "Where the visitor writes a nickname.",
+      "html": "<input class=\"ds-line\" value=\"Bea\" aria-label=\"Nickname mo\">",
+      "css": ".ds-line{width:16rem;height:3.5rem;border:0;border-bottom:3px solid #12355e;background:transparent;color:#1558ab;font:700 1.75rem/1.2 Gabarito,sans-serif}.ds-line:focus-visible{outline:none;border-color:#1f6b4c}"
+    },
+    {
+      "name": "Paper row",
+      "kind": "custom",
+      "refersTo": "button-secondary",
+      "description": "One paper in the list.",
+      "html": "<a class=\"ds-row\" href=\"#\"><b>NBI Clearance</b><span class=\"ds-ag\">NBI</span><span class=\"ds-bl\">Karaniwang hinihingi sa trabaho at abroad.</span></a>",
+      "css": ".ds-row{display:grid;grid-template-columns:1fr auto;width:26rem;padding:.85rem .6rem;border-radius:.5rem;background:#fff;color:#12355e;text-decoration:none;font:400 1rem/1.5 'Hanken Grotesk',sans-serif}.ds-row b{font:700 1.125rem/1.375 Gabarito,sans-serif}.ds-ag{grid-row:1/3;grid-column:2;align-self:center}.ds-bl{color:#46617e}.ds-row:hover{background:#e8f2fc}.ds-row:focus-visible{outline:3px solid #1558ab;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Applicant's Envelope",
+    "overview": "PapelessPH opens with the clear plastic envelope people carry to a government office, lying on a sheet of ruled pad paper. Cody stands in it and asks one question. The visitor writes a nickname on the label, and the envelope snaps shut.\n\nIt is professional but cute. Cody supplies the cute part. The type and layout stay neat, because people need to trust the requirements.",
+    "keyCharacteristics": [
+      "One blue plastic envelope on white ruled paper.",
+      "One question at a time.",
+      "Green for the main action and the snap.",
+      "The user's nickname is set in Print Blue, in the same face as the text around it."
+    ],
+    "rules": [
+      {
+        "name": "The One Accent Rule",
+        "body": "Go Green marks the primary action, the snap, the line being written on and anything finished. Do not add a second bright accent.",
+        "section": "colors"
+      },
+      {
+        "name": "The Locked Cody Rule",
+        "body": "Cody and the logo keep their own brown, cream, mint and peach. Never recolour them to match the page.",
+        "section": "colors"
+      },
+      {
+        "name": "The Blue Name Rule",
+        "body": "The nickname is set apart by colour, never by a different typeface.",
+        "section": "typography"
+      },
+      {
+        "name": "The Glare Behind Rule",
+        "body": "Plastic glare sits on the back film. It never crosses text.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep each page to one clear question or task.",
+      "Do keep requirement text navy on white.",
+      "Do keep unconfirmed details marked \"I-confirm muna\"."
+    ],
+    "donts": [
+      "Don't make it look like a children's app: no pastel dots, bubbly outlines or bouncing text.",
+      "Don't make it look like an official government portal: no seals, crests or agency branding.",
+      "Don't use emoji as icons in redesigned pages.",
+      "Don't write jokes or slang in paper descriptions. One plain sentence on what the paper is for.",
+      "Don't use hard offset shadows on buttons."
+    ]
+  }
+}
